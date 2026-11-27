@@ -159,9 +159,7 @@ def build(card, template, similar):
         product["category"] = card["type"]
     if card.get("note"):
         product["description"] = card["note"]
-    if price:
-        product["offers"] = {"@type": "Offer", "price": int(round(float(price))), "priceCurrency": "INR", "url": url,
-                             "seller": {"@type": "Organization", "name": BUSINESS}}
+    # No Offer: the shop takes enquiries and shows MRP only, so no price is published as a purchasable offer.
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": room, "item": BASE + "collections.html#" + card["room"]},
