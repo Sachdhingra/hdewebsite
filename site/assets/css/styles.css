@@ -728,5 +728,6 @@ p { margin: 0; }
   .hero-room__stage { position: relative; isolation: isolate; overflow: hidden; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); min-height: clamp(460px, 72svh, 640px); }
   .hero-room__stage::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(24,18,14,.15) 0%, rgba(24,18,14,.55) 50%, rgba(24,18,14,.88) 100%); }
   .hero-room__copy { max-width: none; padding-block: 28px 72px; }
-  .hero-room__sound { left: auto; right: var(--gutter); bottom: 16px; }
+  /* Top-right on phones so the sticky Call/WhatsApp/Quote bar never covers it. */
+  .hero-room__sound { left: auto; right: var(--gutter); top: 16px; bottom: auto; }
 }
