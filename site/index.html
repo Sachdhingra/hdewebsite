@@ -192,8 +192,8 @@
             <source data-src="assets/video/room-hero.mp4" type="video/mp4">
             <source data-src="assets/video/room-hero.webm" type="video/webm">
           </video>
-          <!-- Sound button: stays hidden until the hero video file has an audio track. Set data-hero-audio="off" when it does. -->
-          <button class="hero-room__sound" type="button" data-hero-sound data-hero-audio="off" aria-pressed="false" hidden>
+          <!-- Sound button: shown because the hero video has an audio track. Set data-hero-audio="off" to hide it for a silent video. -->
+          <button class="hero-room__sound" type="button" data-hero-sound data-hero-audio="on" aria-pressed="false" hidden>
             <svg class="icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/></svg>
             <svg class="icon-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
             <span data-hero-sound-label>Sound on</span>
