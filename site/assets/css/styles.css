@@ -725,8 +725,19 @@ p { margin: 0; }
   .hero-room { background: var(--stone); }
   .hero-room::after { content: none; }
   .hero-room .hero-room__wrap { grid-template-columns: 1fr; padding-top: 0; }
-  .hero-room__stage { position: relative; isolation: isolate; overflow: hidden; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); min-height: clamp(460px, 72svh, 640px); }
-  .hero-room__stage::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(24,18,14,.15) 0%, rgba(24,18,14,.55) 50%, rgba(24,18,14,.88) 100%); }
-  .hero-room__copy { max-width: none; padding-block: 28px 72px; }
-  .hero-room__sound { left: auto; right: var(--gutter); bottom: 16px; }
+  /* The copy sits at the bottom of the video so the top stays clear and bright; only the bottom is shaded, for legibility */
+  .hero-room__stage { position: relative; isolation: isolate; overflow: hidden; margin-inline: calc(-1 * var(--gutter)); padding-inline: var(--gutter); min-height: clamp(460px, 62svh, 620px); align-items: flex-end; }
+  .hero-room__stage::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(24,18,14,0) 0%, rgba(24,18,14,0) 55%, rgba(24,18,14,.45) 72%, rgba(24,18,14,.8) 100%); }
+  .hero-room__copy { max-width: none; padding-block: 20px 24px; text-shadow: 0 1px 10px rgba(0,0,0,.45); }
+  .hero-room__copy .btn { text-shadow: none; }
+  .hero-room__sound { left: auto; right: var(--gutter); top: 16px; bottom: auto; }
+}
+@media (max-width: 600px) {
+  .hero-room__copy { padding-block: 12px 16px; }
+  .hero-room__copy h1 { font-size: clamp(1.3rem, 5.6vw, 1.55rem); line-height: 1.2; }
+  .hero-room__copy p { font-size: .84rem; line-height: 1.45; margin-block: 6px 10px; }
+  .hero-room__copy .eyebrow { font-size: .64rem; letter-spacing: .14em; margin-bottom: 4px; }
+  .hero-room__copy .btns { flex-wrap: nowrap; gap: 8px; margin-top: 0; }
+  .hero-room__copy .btns .btn { flex: 1 1 0; min-width: 0; min-height: 40px; padding: 8px 10px; font-size: .8rem; white-space: nowrap; }
+  .hero-room__sound { min-height: 40px; padding: 0 12px; font-size: .82rem; }
 }
