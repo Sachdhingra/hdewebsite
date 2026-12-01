@@ -583,8 +583,18 @@
       image: gallery.slice(0, 4).map(abs), sku: sku || card.sku || undefined, brand: { "@type": "Brand", name: "Godrej Interio" },
       category: card.type || undefined, description: card.note || undefined
     };
-    if (price) data.offers = { "@type": "Offer", price: Math.round(price), priceCurrency: "INR", url: url, seller: { "@type": "Organization", name: B.name } };
+    // No Offer: the shop takes enquiries and shows MRP only, so no price is published as a purchasable offer.
     el.textContent = JSON.stringify(data);
+  }
+
+  // Same rule as tools/build_products.py page_title(): keep titles near 60 characters.
+  function pageTitle(name) {
+    var full = name + " in " + B.city + " | " + B.name;
+    if (full.length <= 60) return full;
+    var suffix = " in " + B.city + " | HDE";
+    if ((name + suffix).length <= 60) return name + suffix;
+    var head = name.slice(0, 60 - suffix.length), i = head.lastIndexOf(" ");
+    return (i > 0 ? head.slice(0, i) : head) + suffix;
   }
 
   function mountProductPage() {
@@ -612,7 +622,7 @@
       var pageUrl = siteHref(productPath(optionId));
       var waText = "Hi, I'm interested in the " + name + " (" + (isMrp ? "MRP " : "") + rupees(price) + "). Please share your best price and stock. " + pageUrl;
 
-      document.title = name + " in " + B.city + " | " + B.name;
+      document.title = pageTitle(name);
       setMeta("description", name + ", " + (isMrp ? "MRP " : "") + rupees(price) + ". " + (card.note || "") + ". Available at " + B.name + ", " + B.city + ".");
       setMeta("og:title", name);
       setMeta("og:image", gallery[0]);
