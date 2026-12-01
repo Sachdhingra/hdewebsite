@@ -11894,7 +11894,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 3,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/k/i/kitchenmodel02v2_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/i/kitchenmodel02v2_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "kitchenmodel03",
@@ -11927,7 +11927,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 3,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/k/i/kitchenmodel03_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/i/kitchenmodel03_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "aspire-fabric-sofa-set-gint831",
@@ -22151,7 +22151,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "No Warranty, Natural Brown, Sheesham Wood",
   "image": "assets/img/products/56101501sd00073.jpg",
   "source": "https://interio.com/product/waltz-bar-cabinet-56101501SD00073",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101501sd00073_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101501sd00073_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00712",
@@ -22165,7 +22165,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "Shop Dream Box 4.5-Litres Steel Digital Home Locker1-Year + 6-Months Warranty, Electronic Lock, Pink Online. Get great d",
   "image": "assets/img/products/46171591sd00712.jpg",
   "source": "https://interio.com/product/dream-box-steel-digital-home-locker-GINT978",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00712_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/4/6/46171591sd00712_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00714",
@@ -22179,7 +22179,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00714.jpg",
   "source": "https://interio.com/product/nx-advanced-160l-digital-biometric-and-key-lock-home-locker-46171591SD00714",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00714_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00714_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00715",
@@ -22193,7 +22193,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00715.jpg",
   "source": "https://interio.com/product/nx-advanced-210l-digital-biometric-and-key-lock-home-locker-46171591SD00715",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00715_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00715_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00716",
@@ -22207,7 +22207,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00716.jpg",
   "source": "https://interio.com/product/nx-advanced-370l-digital-biometric-and-key-lock-home-locker-46171591SD00716",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00716_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00716_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00717",
@@ -22221,7 +22221,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00717.jpg",
   "source": "https://interio.com/product/nx-advanced-560l-digital-biometric-and-key-lock-home-locker-46171591SD00717",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00717_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00717_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00748",
@@ -22235,7 +22235,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00748.jpg",
   "source": "https://interio.com/product/nx-pro-luxe-30l-digital-and-biometric-home-locker-46171591SD00748",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00748_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00748_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00750",
@@ -22249,7 +22249,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00750.jpg",
   "source": "https://interio.com/product/nx-pro-luxe-48l-digital-and-biometric-home-locker-46171591SD00750",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00750_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00750_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00705",
@@ -22263,7 +22263,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00705.jpg",
   "source": "https://interio.com/product/verge-pl-2-litres-steel-biometric-home-locker-46171591SD00705",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00705_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00705_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02537",
@@ -22295,7 +22295,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
    }
   ],
   "variants": 3,
-  "remoteImage": "https://interio.com/media/catalog/product/5/2/52121512sd02537_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/2/52121512sd02537_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02535",
@@ -22327,7 +22327,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
    }
   ],
   "variants": 3,
-  "remoteImage": "https://interio.com/media/catalog/product/5/2/52121512sd02535_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/2/52121512sd02535_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02531",
@@ -22369,7 +22369,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
    }
   ],
   "variants": 5,
-  "remoteImage": "https://interio.com/media/catalog/product/5/2/52121512sd02531_01_1920_x_1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/2/52121512sd02531_01_1920_x_1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00610",
@@ -22383,7 +22383,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00610.jpg",
   "source": "https://interio.com/product/centiguard-169l-digital-safe-fire-resistant-46171591SD00610",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00610_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00610_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00609",
@@ -22397,7 +22397,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00609.jpg",
   "source": "https://interio.com/product/centiguard-89l-digital-lock-fire-resistant-safe-46171591SD00609",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00609_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00609_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00005",
@@ -22411,7 +22411,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Grey, CRCA Steel",
   "image": "assets/img/products/46171591sd00005.jpg",
   "source": "https://interio.com/product/e-swipe-el-silver-digital-locker-with-magnetic-card-access-46171591SD00005",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00005_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00005_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00722",
@@ -22536,7 +22536,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Ebony, CRCA Steel",
   "image": "assets/img/products/46171591sd00571.jpg",
   "source": "https://interio.com/product/nx-pro-25l-digital-home-locker-46171591SD00571",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00571_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00571_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00728",
@@ -22550,7 +22550,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Ebony, CRCA Steel",
   "image": "assets/img/products/46171591sd00728.jpg",
   "source": "https://interio.com/product/nx-pro-dual-mode-sliding-lock-digital-biometric-safe-46171591SD00728",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00728_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00728_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00020",
@@ -22564,7 +22564,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Gold & Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00020.jpg",
   "source": "https://interio.com/product/rhino-55-litres-steel-digital-home-locker-46171591SD00020",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00020_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00020_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00702",
@@ -22578,7 +22578,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Gold & Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00702.jpg",
   "source": "https://interio.com/product/rhino-advanced-v2-79-litres-steel-digital-home-locker-46171591SD00702",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00702_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00702_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00706",
@@ -22592,7 +22592,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00706.jpg",
   "source": "https://interio.com/product/verge-pl-2-litres-steel-digital-home-locker-46171591SD00706",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00706_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00706_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00255",
@@ -22640,7 +22640,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00255_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00255_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00258",
@@ -22688,7 +22688,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00258_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00258_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00213",
@@ -22702,7 +22702,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sonoma Oak, Particle Board",
   "image": "assets/img/products/56101505sd00213.jpg",
   "source": "https://interio.com/product/reve-engineered-wood-display-unit-for-kids-56101505SD00213",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00213_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00213_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00200",
@@ -22716,7 +22716,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00200.jpg",
   "source": "https://interio.com/product/alessa-engineered-wood-left-hand-display-unit-56101505sd00200",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00200_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00200_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00201",
@@ -22730,7 +22730,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00201.jpg",
   "source": "https://interio.com/product/alessa-engineered-wood-right-hand-display-unit-56101505sd00201",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00201_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00201_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00187",
@@ -22758,7 +22758,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00187_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00187_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00177",
@@ -22772,7 +22772,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "No Warranty, Cinnamon, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00177.jpg",
   "source": "https://interio.com/product/europa-engineered-wood-display-unit-56101505SD00177",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00177_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00177_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101501sd00082",
@@ -22786,7 +22786,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown, Engineered Wood",
   "image": "assets/img/products/56101501sd00082.jpg",
   "source": "https://interio.com/product/ewa-engineered-wood-book-shelf-56101501SD00082",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101501sd00082_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101501sd00082_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00185",
@@ -22800,7 +22800,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Cherry, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00185.jpg",
   "source": "https://interio.com/product/expo-engineered-wood-large-display-unit-56101505sd00185",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00186",
@@ -22814,7 +22814,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Cherry, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00186.jpg",
   "source": "https://interio.com/product/expo-engineered-wood-small-display-unit-56101505SD00186",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00186_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00186_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00123",
@@ -22828,7 +22828,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown, Particle Board",
   "image": "assets/img/products/56101505sd00123.jpg",
   "source": "https://interio.com/product/meraki-engineered-wood-display-unit-56101505SD00123",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00123_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00123_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00192",
@@ -22842,7 +22842,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown & Cream, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00192.jpg",
   "source": "https://interio.com/product/osiris-engineered-wood-display-unit-56101505sd00192",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00192_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00192_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00195",
@@ -22856,7 +22856,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "No Warranty, Brown & Cream, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00195.jpg",
   "source": "https://interio.com/product/senate-engineered-wood-display-unit-56101505SD00195",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00195_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00195_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00180",
@@ -22870,7 +22870,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Cinnamon, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00180.jpg",
   "source": "https://interio.com/product/sienna-engineered-wood-display-unit-and-bookshelf-56101505SD00180",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00180_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00180_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00280",
@@ -22884,7 +22884,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Black & Ivory, CRCA Steel",
   "image": "assets/img/products/46171591sd00280.jpg",
   "source": "https://interio.com/product/centigaurd-steel-1060-fire-safe-home-locker-ecbs-certified-upto-90-mins-46171591SD00280",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00280_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00280_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00278",
@@ -22898,7 +22898,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Black & Ivory, CRCA Steel",
   "image": "assets/img/products/46171591sd00278.jpg",
   "source": "https://interio.com/product/centigaurd-steel-560-fire-safe-home-locker-ecbs-certified-upto-120-mins-46171591SD00278",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00278_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00278_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00699",
@@ -22912,7 +22912,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00699.jpg",
   "source": "https://interio.com/product/citadel-45l-v2-key-locker-46171591SD00699",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00699_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00699_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00497",
@@ -22995,7 +22995,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Grey, CRCA Steel",
   "image": "assets/img/products/46171591sd00737.jpg",
   "source": "https://interio.com/product/nx-key-storage-locker-46171591SD00737",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00737_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00737_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00753",
@@ -23009,7 +23009,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Grey, CRCA Steel",
   "image": "assets/img/products/46171591sd00753.jpg",
   "source": "https://interio.com/product/nx-seal-floor-locker-46171591SD00753",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00753_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00753_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00031",
@@ -23023,7 +23023,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Red, CRCA Steel",
   "image": "assets/img/products/46171591sd00031.jpg",
   "source": "https://interio.com/product/premium-coffer-v1-keylock-safe-46171591SD00031",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00031_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00031_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00621",
@@ -23037,7 +23037,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Gold & Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00621.jpg",
   "source": "https://interio.com/product/rhino-advanced-79-litres-steel-manual-home-locker-46171591SD00621",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00621_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00621_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00764",
@@ -23083,7 +23083,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, Gold & Black, CRCA Steel",
   "image": "assets/img/products/46171591sd00139.jpg",
   "source": "https://interio.com/product/rhino-v1-55-litres-steel-manual-home-locker-46171591SD00139",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00139_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00139_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "46171591sd00193",
@@ -23097,7 +23097,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year + 6-Months Warranty, White, CRCA Steel",
   "image": "assets/img/products/46171591sd00193.jpg",
   "source": "https://interio.com/product/safire-40l-key-lock-safe-fire-resistant-46171591SD00193",
-  "remoteImage": "https://interio.com/media/catalog/product/4/6/46171591sd00193_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00193_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00104",
@@ -23145,7 +23145,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00104_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00104_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00094",
@@ -23159,7 +23159,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sepia Brown, CRCA Steel",
   "image": "assets/img/products/56101531sd00094.jpg",
   "source": "https://interio.com/product/step-in-12-pair-lockable-steel-shoe-cabinet-sepia-brown-56101531SD00094",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00094_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00094_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00093",
@@ -23173,7 +23173,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sepia Brown, CRCA Steel",
   "image": "assets/img/products/56101531sd00093.jpg",
   "source": "https://interio.com/product/step-in-8-pair-lockable-steel-shoe-cabinet-sepia-brown-56101531SD00093",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00093_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00093_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00020",
@@ -23187,7 +23187,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown & Beige, Prelaminated Particle Board",
   "image": "assets/img/products/56101531sd00020.jpg",
   "source": "https://interio.com/product/meraki-16-pairs-engineered-wood-shoe-cabinet-56101531sd00020",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00020_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00020_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00044",
@@ -23201,7 +23201,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Cinnamon, Prelaminated Particle Board",
   "image": "assets/img/products/56101531sd00044.jpg",
   "source": "https://interio.com/product/sienna-16-pairs-engineered-wood-shoe-cabinet-56101531sd00044",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00044_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00044_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00049",
@@ -23215,7 +23215,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured White, CRCA Steel",
   "image": "assets/img/products/56101531sd00049.jpg",
   "source": "https://interio.com/product/step-in-16-pairs-steel-shoe-cabinet-56101531SD00049",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00049_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00049_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101531sd00054",
@@ -23229,7 +23229,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown Maple, Prelaminated Particle Board",
   "image": "assets/img/products/56101531sd00054.jpg",
   "source": "https://interio.com/product/waves-advance-16-pairs-engineered-wood-shoe-cabinet-56101531sd00054",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101531sd00054_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00054_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00260",
@@ -23277,7 +23277,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00260_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00260_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00262",
@@ -23325,7 +23325,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00262_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00262_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02185",
@@ -23415,7 +23415,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Portabella Matte, CRCA Steel",
   "image": "assets/img/products/30161803sd01953.jpg",
   "source": "https://interio.com/product/orane-2-door-steel-almirah-textured-portabella-30161803SD01953",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01953_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01953_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01954",
@@ -23429,7 +23429,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/30161803sd01954.jpg",
   "source": "https://interio.com/product/orane-2-door-steel-almirah-textured-shellwine-red-30161803SD01954",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01954_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01954_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "orane2drpbt166",
@@ -23443,7 +23443,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Portabella Matte, CRCA Steel",
   "image": "assets/img/products/orane2drpbt166.jpg",
   "source": "https://interio.com/product/orane-2-door-steel-almirah-with-mirror-textured-portabella-ORANE2DRPBT166",
-  "remoteImage": "https://interio.com/media/catalog/product/o/r/orane2drpbt166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/o/r/orane2drpbt166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "orane2drsrt166",
@@ -23457,7 +23457,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/orane2drsrt166.jpg",
   "source": "https://interio.com/product/orane-2-door-steel-almirah-with-mirror-textured-shellwine-red-ORANE2DRSRT166",
-  "remoteImage": "https://interio.com/media/catalog/product/o/r/orane2drsrt166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/o/r/orane2drsrt166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shclay184",
@@ -23495,7 +23495,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shclay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shclay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shblu184",
@@ -23533,7 +23533,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shblu184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shblu184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcalen184",
@@ -23571,7 +23571,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcalen184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcalen184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcerem184",
@@ -23609,7 +23609,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcerem184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcerem184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcay184",
@@ -23647,7 +23647,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shdust184",
@@ -23685,7 +23685,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shdust184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shdust184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shlilac184",
@@ -23723,7 +23723,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shlilac184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shlilac184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shplus184",
@@ -23761,7 +23761,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shplus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shplus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shport184",
@@ -23799,7 +23799,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shport184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shport184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shpurp184",
@@ -23837,7 +23837,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shpurp184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shpurp184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shroy184",
@@ -23875,7 +23875,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shroy184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shroy184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shrus184",
@@ -23913,7 +23913,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shrus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shrus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shseap184",
@@ -23951,7 +23951,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shseap184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shseap184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shshell184",
@@ -23989,7 +23989,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shshell184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shshell184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shwinbr184",
@@ -24027,7 +24027,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shwinbr184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shwinbr184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shclay185",
@@ -24065,7 +24065,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shclay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shclay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shblu185",
@@ -24103,7 +24103,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shblu185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shblu185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcalen185",
@@ -24141,7 +24141,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcalen185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcalen185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcerem185",
@@ -24179,7 +24179,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcerem185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcerem185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shcay185",
@@ -24217,7 +24217,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shcay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shcay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shdust185",
@@ -24255,7 +24255,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shdust185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shdust185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shlilac185",
@@ -24293,7 +24293,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shlilac185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shlilac185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shplus185",
@@ -24331,7 +24331,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shplus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shplus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shport185",
@@ -24369,7 +24369,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shport185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shport185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shpurp185",
@@ -24407,7 +24407,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shpurp185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shpurp185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shroy185",
@@ -24445,7 +24445,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shroy185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shroy185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shrus185",
@@ -24483,7 +24483,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shrus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shrus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shseap185",
@@ -24521,7 +24521,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shseap185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shseap185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shshell185",
@@ -24559,7 +24559,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shshell185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shshell185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr2shwinbr185",
@@ -24597,7 +24597,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shwinbr185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shwinbr185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbclay184",
@@ -24625,7 +24625,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbclay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbclay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbblu184",
@@ -24653,7 +24653,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbblu184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbblu184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbcalen184",
@@ -24681,7 +24681,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbcalen184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbcalen184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbcerem184",
@@ -24736,7 +24736,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbcay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbcay184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbdust184",
@@ -24764,7 +24764,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbdust184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbdust184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbiced184",
@@ -24792,7 +24792,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbiced184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbiced184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlblilac184",
@@ -24820,7 +24820,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlblilac184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlblilac184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbplus184",
@@ -24848,7 +24848,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbplus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbplus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbport184",
@@ -24876,7 +24876,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbport184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbport184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbpurp184",
@@ -24904,7 +24904,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbpurp184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbpurp184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbroy184",
@@ -24932,7 +24932,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbroy184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbroy184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbrus184",
@@ -24960,7 +24960,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbrus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbrus184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbseap184",
@@ -24988,7 +24988,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbseap184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbseap184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbshell184",
@@ -25016,7 +25016,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbshell184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbshell184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbwinbr184",
@@ -25044,7 +25044,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbwinbr184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbwinbr184_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbclay185",
@@ -25072,7 +25072,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbclay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbclay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbblu185",
@@ -25100,7 +25100,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbblu185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbblu185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbcalen185",
@@ -25128,7 +25128,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbcalen185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbcalen185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbcerem185",
@@ -25156,7 +25156,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbcerem185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbcerem185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbcay185",
@@ -25184,7 +25184,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbcay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbcay185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbdust185",
@@ -25212,7 +25212,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbdust185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbdust185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbiced185",
@@ -25240,7 +25240,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbiced185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbiced185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlblilac185",
@@ -25268,7 +25268,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlblilac185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlblilac185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbplus185",
@@ -25296,7 +25296,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbplus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbplus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbport185",
@@ -25324,7 +25324,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbport185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbport185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbpurp185",
@@ -25352,7 +25352,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbpurp185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbpurp185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbroy185",
@@ -25380,7 +25380,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbroy185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbroy185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbrus185",
@@ -25408,7 +25408,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbrus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbrus185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbseap185",
@@ -25436,7 +25436,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbseap185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbseap185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbshell185",
@@ -25464,7 +25464,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbshell185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbshell185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbwinbr185",
@@ -25492,7 +25492,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbwinbr185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbwinbr185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2drlbdpmb",
@@ -25543,7 +25543,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Precoated Grey Oak, CRCA Steel",
   "image": "assets/img/products/30161803sd02056.jpg",
   "source": "https://interio.com/product/slimline-dual-2-door-steel-almirah-precoated-grey-oak-30161803SD02056",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02056_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02056_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02132",
@@ -25716,7 +25716,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Imperial Oak, Particle Board",
   "image": "assets/img/products/56101509sd00218.jpg",
   "source": "https://interio.com/product/adria-2-door-wooden-wardrobe-imperial-oak-56101509sd00218",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00218_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00218_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00637",
@@ -25730,7 +25730,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56101509sd00637.jpg",
   "source": "https://interio.com/product/alina-1200w-3-door-engineered-wooden-wardrobe-walnut-56101509sd00637",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00637_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00637_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00638",
@@ -25744,7 +25744,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56101509sd00638.jpg",
   "source": "https://interio.com/product/alina-1600w-4-door-engineered-wooden-wardrobe-walnut-56101509sd00638",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00638_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00638_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00636",
@@ -25758,7 +25758,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56101509sd00636.jpg",
   "source": "https://interio.com/product/alina-800w-2-door-engineered-wooden-wardrobe-walnut-56101509sd00636",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00636_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00636_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "auraline-2-door-steel-almirah-gint003",
@@ -26209,7 +26209,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Precoated Grey Oak, CRCA Steel",
   "image": "assets/img/products/30161803sd02051.jpg",
   "source": "https://interio.com/product/auraline-men-basic-2-door-steel-almirah-precoated-grey-oak-30161803SD02051",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02051_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02051_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02148",
@@ -26434,7 +26434,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Mild Steel",
   "image": "assets/img/products/56111500sd00568.jpg",
   "source": "https://interio.com/product/core-900-x-1200-metal-storage-56111500SD00568",
-  "remoteImage": "https://interio.com/media/catalog/product/c/o/core1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/c/o/core1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02135",
@@ -26526,7 +26526,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Grey, MDF with Back Painted Glass",
   "image": "assets/img/products/56101509sd00260.jpg",
   "source": "https://interio.com/product/element-general-unit-1-2-door-wooden-wardrobe-white-grey-56101509sd00260",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00260_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00260_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00261",
@@ -26540,7 +26540,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Grey, MDF with Back Painted Glass",
   "image": "assets/img/products/56101509sd00261.jpg",
   "source": "https://interio.com/product/element-general-unit-2-door-wooden-wardrobe-white-grey-56101509sd00261",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00261_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00261_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00758",
@@ -26554,7 +26554,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Porcelain, Prelaminated Particle Board",
   "image": "assets/img/products/56101509sd00758.jpg",
   "source": "https://interio.com/product/ergonest-2140w-2-door-sliding-door-wooden-wardrobe-almirah-porcelain-56101509SD00758",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00758_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00758_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02323",
@@ -26568,7 +26568,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Sea Pine, CRCA Steel",
   "image": "assets/img/products/30161803sd02323.jpg",
   "source": "https://interio.com/product/flynn-nx-2-door-steel-almirah-textured-seapine-30161803SD02323",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02323_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02323_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "flynnnxsp166",
@@ -26582,7 +26582,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Sea Pine, CRCA Steel",
   "image": "assets/img/products/flynnnxsp166.jpg",
   "source": "https://interio.com/product/flynn-nx-2-door-steel-almirah-with-mirror-textured-seapine-FLYNNNXSP166",
-  "remoteImage": "https://interio.com/media/catalog/product/f/l/flynnnxsp166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/f/l/flynnnxsp166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101509sd00384",
@@ -26596,7 +26596,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Brown, Prelaminated Particle Board",
   "image": "assets/img/products/56101509sd00384.jpg",
   "source": "https://interio.com/product/grove-2-door-wooden-wardrobe-brown-56101509sd00384",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00384_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00384_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "kalistadrssr01",
@@ -26610,7 +26610,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Beige, Engineered Wood",
   "image": "assets/img/products/kalistadrssr01.jpg",
   "source": "https://interio.com/product/kalista-3-door-wooden-wardrobe-with-dresser-beige-kalistadrssr01",
-  "remoteImage": "https://interio.com/media/catalog/product/k/a/kalistadrssr01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/a/kalistadrssr01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "kalistadrssr02",
@@ -26624,7 +26624,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Cream, Engineered Wood",
   "image": "assets/img/products/kalistadrssr02.jpg",
   "source": "https://interio.com/product/kalista-3-door-wooden-wardrobe-with-dresser-cream-kalistadrssr02",
-  "remoteImage": "https://interio.com/media/catalog/product/k/a/kalistadrssr02_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/a/kalistadrssr02_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02144",
@@ -26681,7 +26681,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Phiroja Blue, CRCA Steel",
   "image": "assets/img/products/30161803sd02239.jpg",
   "source": "https://interio.com/product/luminex-nx-2-door-steel-almirah-textured-phiroja-blue-30161803SD02239",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02239_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02239_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "luminexnx166blu",
@@ -26695,7 +26695,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Phiroja Blue, CRCA Steel",
   "image": "assets/img/products/luminexnx166blu.jpg",
   "source": "https://interio.com/product/luminex-nx-2-door-steel-almirah-with-mirror-textured-phiroja-blue-LUMINEXNX166BLU",
-  "remoteImage": "https://interio.com/media/catalog/product/l/u/luminexnx166blu_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/l/u/luminexnx166blu_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "marc2dr166",
@@ -26709,7 +26709,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Mulberry, CRCA Steel",
   "image": "assets/img/products/marc2dr166.jpg",
   "source": "https://interio.com/product/marc-2-door-steel-almirah-with-mirror-textured-mulberry-MARC2DR166",
-  "remoteImage": "https://interio.com/media/catalog/product/m/a/marc2dr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/m/a/marc2dr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01758",
@@ -26819,7 +26819,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Matte Tree Mist, CRCA Steel",
   "image": "assets/img/products/30161803sd02209.jpg",
   "source": "https://interio.com/product/slide-n-stack-sliding-2-door-steel-almirah-matte-tree-mist-30161803SD02209",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02209_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02209_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02208",
@@ -26833,7 +26833,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Phiroja Blue, CRCA Steel",
   "image": "assets/img/products/30161803sd02208.jpg",
   "source": "https://interio.com/product/slide-n-stack-sliding-2-door-steel-almirah-textured-phiroja-blue-30161803SD02208",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02208_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02208_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101508sd09703",
@@ -26960,7 +26960,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Lilac, CRCA Steel",
   "image": "assets/img/products/30161803sd01728.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-matte-lilac-30161803SD01728",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01728_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01728_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01618",
@@ -26974,7 +26974,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sepia Brown, CRCA Steel",
   "image": "assets/img/products/30161803sd01618.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-matte-sepia-brown-30161803SD01618",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01618_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01618_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01617",
@@ -26988,7 +26988,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Bond White, CRCA Steel",
   "image": "assets/img/products/30161803sd01617.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-textured-bond-white-30161803SD01617",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01617_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01617_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01730",
@@ -27002,7 +27002,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Oatmeal, CRCA Steel",
   "image": "assets/img/products/30161803sd01730.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-textured-oatmeal-30161803SD01730",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01730_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01730_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01622",
@@ -27016,7 +27016,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Phiroja Blue, CRCA Steel",
   "image": "assets/img/products/30161803sd01622.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-textured-phiroja-blue-30161803SD01622",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01622_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01622_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01616",
@@ -27030,7 +27030,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/30161803sd01616.jpg",
   "source": "https://interio.com/product/slide-n-store-xl-2-door-steel-almirah-wardrobe-textured-shell-wine-red-30161803SD01616",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01616_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01616_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02207",
@@ -27044,7 +27044,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sepia Brown, CRCA Steel",
   "image": "assets/img/products/30161803sd02207.jpg",
   "source": "https://interio.com/product/slidease-sliding-2-door-steel-almirah-wardrobe-matte-sepia-brown-30161803SD02207",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02207_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02207_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd02206",
@@ -27058,7 +27058,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/30161803sd02206.jpg",
   "source": "https://interio.com/product/slidease-sliding-2-door-steel-almirah-wardrobe-textured-shell-wine-red-30161803SD02206",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02206_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd02206_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim00242f",
@@ -27139,7 +27139,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2sbwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2sbwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim00001f",
@@ -28064,7 +28064,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 4,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2dr2shpcgrok_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2dr2shpcgrok_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2dr4sbdprs",
@@ -28092,7 +28092,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/slim2drlbawwr.jpg",
   "source": "https://interio.com/product/slimline-2-door-steel-almirah-textured-shellwine-red-and-matte-alpine-white-SLIM2DRLBAWWR",
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim2drlbawwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim2drlbawwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim00281f",
@@ -28158,7 +28158,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim00315n",
@@ -28598,7 +28598,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Tree Mist, CRCA Steel",
   "image": "assets/img/products/slim3drlawdptree.jpg",
   "source": "https://interio.com/product/slimline-3-door-digital-printed-steel-almirah-enchanted-forest-tree-mist-SLIM3DRLAWDPTREE",
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlawdptree_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlawdptree_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlawdptrop",
@@ -28612,7 +28612,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Tropical Haven, CRCA Steel",
   "image": "assets/img/products/slim3drlawdptrop.jpg",
   "source": "https://interio.com/product/slimline-3-door-digital-printed-steel-almirah-sky-grey-tropical-haven-SLIM3DRLAWDPTROP",
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlawdptrop_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlawdptrop_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlawdpsnow",
@@ -28626,7 +28626,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Snowscape, CRCA Steel",
   "image": "assets/img/products/slim3drlawdpsnow.jpg",
   "source": "https://interio.com/product/slimline-3-door-digital-printed-steel-almirah-snowscape-warm-grey-SLIM3DRLAWDPSNOW",
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlawdpsnow_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlawdpsnow_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drldpseatl",
@@ -28654,7 +28654,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drldpseatl_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drldpseatl_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbpcgrok",
@@ -28682,7 +28682,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbpcgrok_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbpcgrok_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim3drlbawwr",
@@ -28696,7 +28696,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Shell Wine Red, CRCA Steel",
   "image": "assets/img/products/slim3drlbawwr.jpg",
   "source": "https://interio.com/product/slimline-3-door-steel-almirah-textured-shellwine-red-and-matte-alpine-white-SLIM3DRLBAWWR",
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slim3drlbawwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/l/slim3drlbawwr_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd00281",
@@ -28753,7 +28753,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Mulberry, CRCA Steel",
   "image": "assets/img/products/30161803sd01031.jpg",
   "source": "https://interio.com/product/slimline-blend-3-door-steel-almirah-wardrobe-with-mirror-textured-mulberry-30161803SD01031",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01031_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01031_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01922",
@@ -28767,7 +28767,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Silver Bullet, CRCA Steel",
   "image": "assets/img/products/30161803sd01922.jpg",
   "source": "https://interio.com/product/slimline-blend-3-door-steel-almirah-wardrobe-with-mirror-textured-silver-bullet-30161803SD01922",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01922_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01922_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd00826",
@@ -28781,7 +28781,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Teal Blue, CRCA Steel",
   "image": "assets/img/products/30161803sd00826.jpg",
   "source": "https://interio.com/product/slimline-blend-3-door-steel-almirah-wardrobe-with-mirror-textured-teal-blue-30161803SD00826",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd00826_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd00826_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "slim2drlawdptrop",
@@ -29138,7 +29138,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "No Warranty, Brown, Particle Board",
   "image": "assets/img/products/56101509sd00639.jpg",
   "source": "https://interio.com/product/stack-2-door-engineered-wooden-wardrobe-brown-56101509sd00639",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00639_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00639_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01740",
@@ -29262,7 +29262,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/u/l/ultraline2dr4sdb166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/u/l/ultraline2dr4sdb166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "ultraline2dr4ssr166",
@@ -29290,7 +29290,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/u/l/ultraline2dr4ssr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/u/l/ultraline2dr4ssr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "ultraline3dr4sdb166",
@@ -29318,7 +29318,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/u/l/ultraline3dr4sdb166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/u/l/ultraline3dr4sdb166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "ultraline3dr4ssr166",
@@ -29346,7 +29346,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 2,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/u/l/ultraline3dr4ssr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/u/l/ultraline3dr4ssr166_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "wald0052",
@@ -29360,7 +29360,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Gunmetal Grey, Prelaminated Particle Board",
   "image": "assets/img/products/wald0052.jpg",
   "source": "https://interio.com/product/waldorf-2-door-wooden-sliding-wardrobe-gunmetal-grey-wald0052",
-  "remoteImage": "https://interio.com/media/catalog/product/w/a/wald0052_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/w/a/wald0052_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01692",
@@ -29374,7 +29374,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Quick Silver, CRCA Steel",
   "image": "assets/img/products/30161803sd01692.jpg",
   "source": "https://interio.com/product/wardrobe-h-2-door-steel-almirah-textured-shell-wine-red-30161803SD01692",
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01692_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/3/0/30161803sd01692_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd00248",
@@ -29431,7 +29431,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Wenge, Particle Board",
   "image": "assets/img/products/56101509sd00136.jpg",
   "source": "https://interio.com/product/zurina-2-door-wooden-wardrobe-wenge-56101509sd00136",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101509sd00136_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00136_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00562",
@@ -29445,7 +29445,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Mild Steel",
   "image": "assets/img/products/56111500sd00562.jpg",
   "source": "https://interio.com/product/bay-1800-x-1950-combo-metal-storage-56111500SD00562",
-  "remoteImage": "https://interio.com/media/catalog/product/b/a/bay3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/a/bay3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00561",
@@ -29459,7 +29459,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Mild Steel",
   "image": "assets/img/products/56111500sd00561.jpg",
   "source": "https://interio.com/product/bay-900-x-1950-display-storage-56111500SD00561",
-  "remoteImage": "https://interio.com/media/catalog/product/b/a/bay2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/a/bay2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00558",
@@ -29473,7 +29473,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Mild Steel",
   "image": "assets/img/products/56111500sd00558.jpg",
   "source": "https://interio.com/product/bay-900-x-1950-metal-storage-56111500SD00558",
-  "remoteImage": "https://interio.com/media/catalog/product/b/a/bay1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/a/bay1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00569",
@@ -29487,7 +29487,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Mild Steel",
   "image": "assets/img/products/56111500sd00569.jpg",
   "source": "https://interio.com/product/core-900-x-1200-display-storage-56111500SD00569",
-  "remoteImage": "https://interio.com/media/catalog/product/c/o/core2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/c/o/core2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161806sd00105",
@@ -29501,7 +29501,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Textured Bond White, Mild Steel",
   "image": "assets/img/products/30161806sd00105.jpg",
   "source": "https://interio.com/product/kd-minor-stroage-cupboard-30161806SD00105",
-  "remoteImage": "https://interio.com/media/catalog/product/k/d/kdminor1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/d/kdminor1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00235",
@@ -29515,7 +29515,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Particle Board",
   "image": "assets/img/products/56101505sd00235.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-entryway-storage-with-mirror-56101505SD00235",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00235_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00235_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00253",
@@ -29563,7 +29563,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   ],
   "variants": 6,
   "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00253_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00253_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00251",
@@ -29590,7 +29590,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
    }
   ],
   "variants": 2,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00251_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00251_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101505sd00249",
@@ -29604,7 +29604,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "No Warranty, Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00249.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-small-media-unit-56101505SD00249",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101505sd00249_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00249_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00537",
@@ -29618,7 +29618,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Red, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00537.jpg",
   "source": "https://interio.com/product/brew-4-person-900-x-900-caf-table-56111500SD00537",
-  "remoteImage": "https://interio.com/media/catalog/product/b/r/brew1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/r/brew1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00538",
@@ -29632,7 +29632,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Yellow, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00538.jpg",
   "source": "https://interio.com/product/brew-4-person-900-x-900-caf-table-56111500SD00538",
-  "remoteImage": "https://interio.com/media/catalog/product/b/r/brew2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/r/brew2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00539",
@@ -29646,7 +29646,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Red, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00539.jpg",
   "source": "https://interio.com/product/brew-6-person-1500-x-900-caf-table-56111500SD00539",
-  "remoteImage": "https://interio.com/media/catalog/product/b/r/brew3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/r/brew3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00540",
@@ -29660,7 +29660,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Yellow, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00540.jpg",
   "source": "https://interio.com/product/brew-6-person-1500-x-900-caf-table-56111500SD00540",
-  "remoteImage": "https://interio.com/media/catalog/product/b/r/brew4_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/b/r/brew4_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00559",
@@ -29674,7 +29674,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00559.jpg",
   "source": "https://interio.com/product/float-800-x-450-height-adjustable-table-56111500SD00559",
-  "remoteImage": "https://interio.com/media/catalog/product/f/l/float1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/f/l/float1_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00560",
@@ -29688,7 +29688,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00560.jpg",
   "source": "https://interio.com/product/float-800-x-450-height-adjustable-table-56111500SD00560",
-  "remoteImage": "https://interio.com/media/catalog/product/f/l/float2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/f/l/float2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101519sd01503",
@@ -29702,7 +29702,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Prelaminated Particle Board",
   "image": "assets/img/products/56101519sd01503.jpg",
   "source": "https://interio.com/product/stance-motorised-height-adjustable-table-1350-x-600-56101519SD01503",
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101519sd01503_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101519sd01503_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00535",
@@ -29716,7 +29716,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00535.jpg",
   "source": "https://interio.com/product/swift-1650-x-600-foldable-table-56111500SD00535",
-  "remoteImage": "https://interio.com/media/catalog/product/s/w/swift5_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/w/swift5_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00536",
@@ -29730,7 +29730,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Mild Steel",
   "image": "assets/img/products/56111500sd00536.jpg",
   "source": "https://interio.com/product/swift-1650-x-600-nested-table-56111500SD00536",
-  "remoteImage": "https://interio.com/media/catalog/product/s/w/swift6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/w/swift6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00549",
@@ -29744,7 +29744,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Mild Steel",
   "image": "assets/img/products/56111500sd00549.jpg",
   "source": "https://interio.com/product/sync-8-person-conference-table-56111500SD00549",
-  "remoteImage": "https://interio.com/media/catalog/product/s/y/sync6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/y/sync6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00545",
@@ -29758,7 +29758,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00545.jpg",
   "source": "https://interio.com/product/sync-meeting-pod-1200-diameter-56111500SD00545",
-  "remoteImage": "https://interio.com/media/catalog/product/s/y/sync2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/y/sync2_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00546",
@@ -29772,7 +29772,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Sugar White, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00546.jpg",
   "source": "https://interio.com/product/sync-meeting-pod-with-power-provision-56111500SD00546",
-  "remoteImage": "https://interio.com/media/catalog/product/s/y/sync3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/y/sync3_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00547",
@@ -29786,6 +29786,6 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "note": "1-Year Warranty, Warm Grey, Prelaminated Particle Board",
   "image": "assets/img/products/56111500sd00547.jpg",
   "source": "https://interio.com/product/sync-meeting-pod-with-power-provision-56111500SD00547",
-  "remoteImage": "https://interio.com/media/catalog/product/s/y/sync4_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/s/y/sync4_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  }
 ] };
