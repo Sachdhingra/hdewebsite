@@ -222,6 +222,8 @@ def main():
     for f in stale:  # products that left the range
         f.unlink()
     print("product pages: %d written, %d removed" % (len(keep), len(stale)))
+    import build_home_fallback  # keeps the homepage's featured-product links in step with the catalogue
+    build_home_fallback.main()
 
 
 if __name__ == "__main__":
