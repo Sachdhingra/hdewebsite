@@ -17,7 +17,7 @@ window.HDE_CONFIG = {
     whatsapp: "919917233664",
     // After-sales service line (user, 2026-10-01), shown in the header strip and footer.
     service: { phone: "+91 90121 06106", phoneHref: "+919012106106", hours: "Mon to Sat, 11 AM to 7 PM" },            // WhatsApp number, digits only with country code (no +)
-    email: "sachdhingra@gmail.com",     // From the Google listing. A business address (e.g. info@yourdomain) looks more professional
+    email: "",  // Intentionally blank: no email is published. Enquiries come through the form, phone and WhatsApp.
     hours: "Open every day, 11:00 AM to 8:00 PM", // From the Google listing
     stripHours: "Showroom open 7 days, 11 AM to 8 PM", // Short version for the header strip (user, 2026-10-01)
     instagram: "https://www.instagram.com/godrej_interio_ddn/", // user, 2026-10-17

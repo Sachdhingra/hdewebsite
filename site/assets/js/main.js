@@ -199,7 +199,7 @@
         '<div><h4>Popular in Dehradun</h4><ul><li><a href="sofas-in-dehradun.html">Sofas</a></li><li><a href="beds-in-dehradun.html">Beds</a></li><li><a href="mattress-in-dehradun.html">Mattresses</a></li><li><a href="godrej-almirah-in-dehradun.html">Godrej almirahs</a></li><li><a href="modular-kitchen-in-dehradun.html">Modular kitchens</a></li><li><a href="dining-tables-in-dehradun.html">Dining tables</a></li></ul></div>' +
         '<div><h4>Help</h4><ul><li><a href="shortlist.html">My shortlist</a></li><li><a href="elite-card.html">Elite Card Programme</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Get a quote</a></li><li><a href="room-planner.html">See it in your room</a></li><li><a href="contact.html#visit">Free consultation</a></li><li><a href="stores.html">Showrooms</a></li><li><a href="contact.html#faq">FAQs</a></li></ul></div>' +
         '<div><h4>Talk to us</h4><ul><li><a href="tel:' + esc(B.phoneHref) + '">' + esc(B.phone) + '</a></li><li><a href="' + waLink("Hi, I have a question.") + '" target="_blank" rel="noopener">WhatsApp</a></li>' +
-          (B.service ? '<li>Service: <a href="tel:' + esc(B.service.phoneHref) + '">' + esc(B.service.phone) + "</a><br>" + esc(B.service.hours) + "</li>" : "") + '<li><a href="mailto:' + esc(B.email) + '">' + esc(B.email) + "</a></li><li>" + esc(B.hours) + "</li></ul></div>" +
+          (B.service ? '<li>Service: <a href="tel:' + esc(B.service.phoneHref) + '">' + esc(B.service.phone) + "</a><br>" + esc(B.service.hours) + "</li>" : "") + (B.email ? '<li><a href="mailto:' + esc(B.email) + '">' + esc(B.email) + "</a></li>" : "") + "<li>" + esc(B.hours) + "</li></ul></div>" +
       "</div>" +
       '<div class="legal"><div class="wrap"><span>&copy; ' + new Date().getFullYear() + " " + esc(B.name) + ". All rights reserved.</span>" +
         "<span>Godrej and Interio are trademarks of their respective owners.</span></div></div></footer>" +
@@ -583,8 +583,18 @@
       image: gallery.slice(0, 4).map(abs), sku: sku || card.sku || undefined, brand: { "@type": "Brand", name: "Godrej Interio" },
       category: card.type || undefined, description: card.note || undefined
     };
-    if (price) data.offers = { "@type": "Offer", price: Math.round(price), priceCurrency: "INR", url: url, seller: { "@type": "Organization", name: B.name } };
+    // No Offer: the shop takes enquiries and shows MRP only, so no price is published as a purchasable offer.
     el.textContent = JSON.stringify(data);
+  }
+
+  // Same rule as tools/build_products.py page_title(): keep titles near 60 characters.
+  function pageTitle(name) {
+    var full = name + " in " + B.city + " | " + B.name;
+    if (full.length <= 60) return full;
+    var suffix = " in " + B.city + " | HDE";
+    if ((name + suffix).length <= 60) return name + suffix;
+    var head = name.slice(0, 60 - suffix.length), i = head.lastIndexOf(" ");
+    return (i > 0 ? head.slice(0, i) : head) + suffix;
   }
 
   function mountProductPage() {
@@ -612,7 +622,7 @@
       var pageUrl = siteHref(productPath(optionId));
       var waText = "Hi, I'm interested in the " + name + " (" + (isMrp ? "MRP " : "") + rupees(price) + "). Please share your best price and stock. " + pageUrl;
 
-      document.title = name + " in " + B.city + " | " + B.name;
+      document.title = pageTitle(name);
       setMeta("description", name + ", " + (isMrp ? "MRP " : "") + rupees(price) + ". " + (card.note || "") + ". Available at " + B.name + ", " + B.city + ".");
       setMeta("og:title", name);
       setMeta("og:image", gallery[0]);
