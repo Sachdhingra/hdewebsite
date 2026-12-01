@@ -106,6 +106,20 @@ def small_card(p):
         esc(p.get("note")), label, rupees(p["from"]))
 
 
+def page_title(name):
+    """Keep titles near the ~60 characters search results show: 'Name in Dehradun | Home Decor Enterprises',
+    then 'Name in Dehradun | HDE', and as a last resort shorten the name at a word boundary."""
+    full = "%s in %s | %s" % (name, CITY, BUSINESS)
+    if len(full) <= 60:
+        return full
+    short = "%s in %s | HDE" % (name, CITY)
+    if len(short) <= 60:
+        return short
+    room = 60 - len(" in %s | HDE" % CITY)
+    cut = name[:room].rsplit(" ", 1)[0] or name[:room]
+    return "%s in %s | HDE" % (cut, CITY)
+
+
 def build(card, template, similar):
     pid = card["id"]
     d = details(pid) or {}
@@ -124,7 +138,7 @@ def build(card, template, similar):
     own_image = BASE + card["image"]
 
     h = template
-    h = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % esc("%s in %s | %s" % (name, CITY, BUSINESS)), h, count=1)
+    h = re.sub(r"<title>.*?</title>", lambda m: "<title>%s</title>" % esc(page_title(name)), h, count=1)
     h = set_meta(h, "description", desc)
     for k in ("og:title", "twitter:title"):
         h = set_meta(h, k, name)
@@ -147,9 +161,7 @@ def build(card, template, similar):
         product["category"] = card["type"]
     if card.get("note"):
         product["description"] = card["note"]
-    if price:
-        product["offers"] = {"@type": "Offer", "price": int(round(float(price))), "priceCurrency": "INR", "url": url,
-                             "seller": {"@type": "Organization", "name": BUSINESS}}
+    # No Offer: the shop takes enquiries and shows MRP only, so no price is published as a purchasable offer.
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE},
         {"@type": "ListItem", "position": 2, "name": room, "item": BASE + "collections.html#" + card["room"]},
