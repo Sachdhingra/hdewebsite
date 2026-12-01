@@ -29078,9 +29078,9 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
   "family": "Slimline XL 3 Door Steel Almirah with Locker and Drawer",
   "from": 116781,
   "mrp": true,
-  "note": "1-Year Warranty, 1 Locker, 2 Drawers, 8 Shelves",
+  "note": "",
   "image": "assets/img/products/slimxl3drldbawspn.jpg",
-  "source": "https://interio.com/product/slimline-xl-3-door-steel-almirah-alpine-white-and-sea-pine-SLIMXL3DRLDBAWSPN",
+  "source": "",
   "options": [
    {
     "id": "slimxl3drldbawspn",
@@ -29119,8 +29119,7 @@ window.HDE_CATALOG = { updated: "2026-12-01", rooms: {"bedroom": {"image": "asse
    }
   ],
   "variants": 7,
-  "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/s/l/slimxl3drldbawspn_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+  "fromPrice": true
  },
  {
   "id": "56101509sd00639",
