@@ -27,13 +27,13 @@ ROOM_NAMES = {"living": "Living Room", "bedroom": "Bedroom", "kitchen": "Modular
               "office": "Home Office", "storage": "Storage"}
 # The Dehradun page that lists each kind of product, so every product links back to its category.
 LANDING = [
-    (("Sofas", "Sofa", "Sofa Sets", "L shaped sofas", "Sofa cum Beds", "Sofa Cum Bed"), "sofas-in-dehradun.html", "Sofas in Dehradun"),
+    (("Sofas", "Sofa Sets", "L shaped sofas", "Sofa cum Beds"), "sofas-in-dehradun.html", "Sofas in Dehradun"),
     (("Recliners",), "recliners-in-dehradun.html", "Recliners in Dehradun"),
-    (("Wooden Beds", "Metal Beds"), "beds-in-dehradun.html", "Beds in Dehradun"),
+    (("Wooden Beds", "Metal Beds", "Beds"), "beds-in-dehradun.html", "Beds in Dehradun"),
     (("Mattress",), "mattress-in-dehradun.html", "Mattresses in Dehradun"),
     (("Steel Almirahs", "Wooden Wardrobes"), "godrej-almirah-in-dehradun.html", "Godrej almirahs in Dehradun"),
     (("Biometric Lockers", "Digital Lockers", "Manual Lockers"), "home-lockers-in-dehradun.html", "Home lockers in Dehradun"),
-    (("Dining Tables", "Dining Sets", "Dining Set"), "dining-tables-in-dehradun.html", "Dining tables in Dehradun"),
+    (("Dining Tables", "Dining Sets"), "dining-tables-in-dehradun.html", "Dining tables in Dehradun"),
     (("Office Chairs", "Work desks & Study Tables"), "office-chairs-in-dehradun.html", "Office chairs in Dehradun"),
     (("Modular Kitchen Sets",), "modular-kitchen-in-dehradun.html", "Modular kitchens in Dehradun"),
 ]

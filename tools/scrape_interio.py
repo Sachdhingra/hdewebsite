@@ -274,6 +274,53 @@ def slug_name(url, sku):
     return re.sub(r"\b(Tv|Ohu|L)\b", lambda m: m.group(1).upper(), name)
 
 
+# Product type from the name, for pages whose scraped category is clearly another product's
+# (dining chairs and sofas filed as "Bed", a storage cupboard as "Recliners"). Rules run in order;
+# the first one whose pattern is in the name decides. The scraped type is kept when it already
+# contains the rule's word, and a rule with no type keeps whatever was scraped.
+NAME_KINDS = [
+    (r"\bcombo\b|convertible|l[ -]shape", None, None),
+    (r"sofa[ -]cum[ -]bed|\bdiwan\b|sofa bed\b", "Sofa cum Beds", "sofa cum bed"),
+    (r"\bbed\b.*\bwith\b.*mattress", None, None),
+    (r"cushion cover", "Cushion Covers", "cushion"),
+    (r"\bmattress", "Mattress", "mattress"),
+    (r"recliner", "Recliners", "recliner"),
+    (r"\bsofa\b", "Sofas", "sofa"),
+    (r"dining chair", "Dining Chairs", "chair"),
+    (r"dining (?:set|table set)", "Dining Sets", "dining set"),
+    (r"dining table", "Dining Tables", "dining table"),
+    (r"bedside table", "Bedside Tables", "bedside"),
+    (r"coffee table", "Coffee Tables", "coffee table"),
+    (r"corner table", "Corner Tables", "corner table"),
+    (r"\bwood(?:en)?\b.*\bwardrobe", "Wooden Wardrobes", "wardrobe"),
+    (r"almirah", "Steel Almirahs", "almirah"),
+    (r"biometric.*locker", "Biometric Lockers", "locker"),
+    (r"\bdigital (?:home )?locker", "Digital Lockers", "locker"),
+    (r"storwel|storage cupboard", "Storage", "storage"),
+    (r"(?:office|ergonomic|executive|mesh|revolving|gaming) chair", "Office Chairs", "chair"),
+    (r"(?:pin ?up|white) board", "Boards", "board"),
+    (r"\bbed\b", "Beds", "bed"),
+]
+# One spelling per type, so the Dehradun pages (which pick products by type) find all of them.
+PLURAL_KINDS = {
+    "Bed": "Beds", "Steel Almirah": "Steel Almirahs", "Sofa": "Sofas", "Sofa Set": "Sofa Sets",
+    "Sofa Cum Bed": "Sofa cum Beds", "L-shaped Sofa": "L shaped sofas", "Recliner": "Recliners",
+    "Coffee Table": "Coffee Tables", "Corner Table": "Corner Tables", "Cushion Cover": "Cushion Covers",
+    "Dining Chair": "Dining Chairs", "Dining Set": "Dining Sets", "Dining Table": "Dining Tables",
+    "Display Unit": "Display Units", "Shoe Rack": "Shoe Racks", "TV Unit": "TV Units",
+}
+
+
+def name_kind(kind, name):
+    """The product's type: the scraped one, unless the name clearly says it is something else."""
+    kind = PLURAL_KINDS.get(kind or "", kind or "")
+    low = (name or "").lower()
+    for pat, target, keep in NAME_KINDS:
+        if re.search(pat, low):
+            return kind if target is None or keep in kind.lower() else target
+    return kind
+
+
 def deal_type(desc):
     """Interio descriptions end with 'Get great deals on <Category> with ...'."""
     m = re.search(r"great deals(?: &(?:amp;)? offers)? on (?:various )?(.+?)(?:\s+(?:with|by)\b|[.!\u2714]|$)", desc, re.I)
@@ -413,9 +460,9 @@ def parse_product(page_html, url, sitemap_images=(), width=640):
     if cid and not desc:
         desc = html.unescape((cfg.get("metaDescriptions") or {}).get(cid) or "")
     kind = deal_type(desc) or details["category"] or (pretty(cats[-1]) if cats else "")
-    # Some almirah pages carry another category's text ("Bed", "Mattress") or none at all.
-    if "almirah" in name.lower() and "almirah" not in kind.lower():
-        kind = "Steel Almirahs"
+    kind = kind[:1].upper() + kind[1:]
+    # Some pages carry another category's text ("Bed" on dining chairs and sofas) or none at all.
+    kind = name_kind(kind, name)
     if not name or price is None:
         return None
     details.pop("category")
@@ -426,7 +473,7 @@ def parse_product(page_html, url, sitemap_images=(), width=640):
         "sku": sku.upper(),
         "name": name,
         "room": room_for(cats, kind + " " + name),
-        "type": kind[:1].upper() + kind[1:],
+        "type": kind,
         "family": name,
         # The site shows the MRP; HDE offers its own discount when the enquiry comes in, so
         # Interio's online selling price is deliberately not stored. `mrp` says the figure is an MRP.
@@ -669,7 +716,7 @@ def load_existing(catalog_path, details_dir):
             continue  # not on the site now
         items.append({
             "slugName": d.get("name"), "id": d["id"], "sku": d.get("sku", ""), "name": d.get("name"),
-            "room": d.get("room") or base["room"], "type": d.get("type", base["type"]),
+            "room": d.get("room") or base["room"], "type": name_kind(d.get("type", base["type"]), d.get("name")),
             "family": d.get("family") or base["family"], "from": d["price"], "mrp": d.get("mrp", False),
             "note": d.get("note", base["note"]), "image": d.get("image", ""),
             "source": d.get("source") or base["source"],
