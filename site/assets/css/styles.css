@@ -128,10 +128,12 @@ p { margin: 0; }
 .mega-cta { grid-row: span 2; background: var(--stone); border-radius: 8px; padding: 20px; display: grid; gap: 12px; align-content: start; }
 .mega-cta p { color: var(--ink-2); font-size: 0.95rem; }
 .header-cta { display: flex; gap: 10px; align-items: center; }
+@media (min-width: 721px) { .header-cta { min-width: 0; } .header-cta > :not(.search) { flex: none; } }
 /* Header search: an inline bar on wide screens, a drop-down panel behind the search button elsewhere. */
-.search { position: relative; display: flex; align-items: center; }
+.search { position: relative; display: flex; align-items: center; flex: 0 1 auto; min-width: 96px; }
+/* The search bar is the one header item that gives way, so the quote button never runs off the page. */
 .search input {
-  width: 200px; height: 46px; padding: 0 14px 0 40px; border: 1px solid var(--line); border-radius: 999px;
+  width: 200px; min-width: 0; flex: 1 1 auto; height: 46px; padding: 0 14px 0 40px; border: 1px solid var(--line); border-radius: 999px;
   background: var(--stone); font: 500 0.92rem var(--body); color: var(--ink);
 }
 .search input:focus { outline: 2px solid var(--walnut); outline-offset: 1px; background: #fff; }
@@ -154,6 +156,8 @@ p { margin: 0; }
 .search-all svg { width: 16px; height: 16px; }
 @media (min-width: 1301px) and (max-width: 1599px) { .search input { width: 104px; } .header-cta { gap: 8px; } .sl-link { width: 44px; height: 44px; } .site-header .wrap { gap: 12px; } .nav > a, .nav-item > button { padding: 10px 9px; } }
 @media (min-width: 1600px) and (max-width: 1799px) { .search input { width: 190px; } }
+/* On wide screens the header may run wider than the page content, so the menu, search and quote button all fit. */
+@media (min-width: 1301px) { .site-header .wrap { max-width: 1680px; } }
 @media (max-width: 720px) {
   .search { display: none; }
   .search-toggle { display: grid; }
