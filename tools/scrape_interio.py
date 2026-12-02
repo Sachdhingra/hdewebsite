@@ -569,7 +569,9 @@ def finalise(items):
     `options` lists every size/colour (id, name, price) so the product page can switch between them."""
     groups = {}
     for it in items:
-        if it.get("from"):
+        # Only products with an MRP: HDE shows the full MRP and quotes its own discount, so a
+        # product whose Interio page gives only a selling price is left off the site (user, 2026-12-02).
+        if it.get("from") and it.get("mrp"):
             groups.setdefault(it["family"].lower(), []).append(it)
     out = []
     for members in groups.values():
@@ -606,7 +608,7 @@ def write_details(items, folder):
     os.makedirs(folder, exist_ok=True)
     keep = set()
     for it in items:
-        if not it.get("from") or not it.get("details"):
+        if not it.get("from") or not it.get("mrp") or not it.get("details"):
             continue
         name = it["id"] + ".json"
         keep.add(name)

@@ -5026,54 +5026,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101508sd09730_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "56101508sd09751",
-  "sku": "56101508SD09751",
-  "name": "Restomagic Latex Queen Bed Foam Mattress",
-  "room": "bedroom",
-  "type": "Mattress",
-  "family": "Restomagic Latex Queen Bed Foam Mattress",
-  "from": 16590,
-  "mrp": false,
-  "note": "5-Years Warranty, Latex Foam",
-  "image": "assets/img/products/56101508sd09751.jpg",
-  "source": "https://interio.com/product/restomagic-latex-queen-bed-foam-mattress-72-x-60-x-6-inches-56101508SD09751",
-  "options": [
-   {
-    "id": "56101508sd09751",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 72 X 60 X 6 Inches",
-    "price": 16590
-   },
-   {
-    "id": "56101508sd09757",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 75 X 60 X 6 Inches",
-    "price": 17190
-   },
-   {
-    "id": "56101508sd09763",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 78 X 60 X 6 Inches",
-    "price": 17990
-   },
-   {
-    "id": "56101508sd09729",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 72 X 60 X 8 Inches",
-    "price": 19190
-   },
-   {
-    "id": "56101508sd09735",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 75 X 60 X 8 Inches",
-    "price": 20090
-   },
-   {
-    "id": "56101508sd09741",
-    "name": "Restomagic Latex Queen Bed Foam Mattress 78 X 60 X 8 Inches",
-    "price": 20690
-   }
-  ],
-  "variants": 6,
-  "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101508sd09751_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "56101508sd09747",
   "sku": "56101508SD09747",
   "name": "Restomagic Latex Single Bed Foam Mattress",
@@ -11582,39 +11534,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00126_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "kitchenmodel02v1",
-  "sku": "KITCHENMODEL02V1",
-  "name": "Modular Kitchen Add-On Set with Countertop, Cabinets and Pull-out Drawers",
-  "room": "kitchen",
-  "type": "Modular Kitchen Sets",
-  "family": "Modular Kitchen Add-On Set with Countertop, Cabinets and Pull-out Drawers",
-  "from": 89053,
-  "mrp": false,
-  "note": "10-Year Warranty, Minx Oak(Wooden Textured Matte Finish) & Irish Cream (Solid Glossy Finish), High Density High Moisture Resistance Wood",
-  "image": "assets/img/products/kitchenmodel02v1.jpg",
-  "source": "https://interio.com/product/modular-kitchen-add-on-set-with-countertop-cabinets-and-pull-out-drawers-KITCHENMODEL02V1",
-  "options": [
-   {
-    "id": "kitchenmodel02v1",
-    "name": "Minx Oak(Wooden Textured Matte Finish) & Irish Cream (Solid Glossy Finish)",
-    "price": 89053
-   },
-   {
-    "id": "kitchenmodel02v2",
-    "name": "Minx Oak(Wooden Textured Matte Finish) & Tobasco (Solid Glossy Finish)",
-    "price": 89053
-   },
-   {
-    "id": "kitchenmodel02v3",
-    "name": "Irish Cream (Solid Glossy Finish)",
-    "price": 90651
-   }
-  ],
-  "variants": 3,
-  "fromPrice": true,
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/k/i/kitchenmodel02v1_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "kitchenmodel03",
   "sku": "KITCHENMODEL03",
   "name": "Modular Kitchen Complete Set with Countertop, Cabinets and Pull-out Drawers",
@@ -13193,20 +13112,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02697_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "52121512sd02702",
-  "sku": "52121512SD02702",
-  "name": "Blue Embossed Velvet Cushion Cover",
-  "room": "living",
-  "type": "Cushion Covers",
-  "family": "Blue Embossed Velvet Cushion Cover",
-  "from": 740,
-  "mrp": false,
-  "note": "Blue, Velvet",
-  "image": "assets/img/products/52121512sd02702.jpg",
-  "source": "https://interio.com/product/blue-embossed-velvet-cushion-cover-52121512SD02702",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02702_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "52121512sd02605",
   "sku": "52121512SD02605",
   "name": "Blue Frame Abstract Printed Polyester Cushion Cover",
@@ -13375,20 +13280,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02715_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "52121512sd02703",
-  "sku": "52121512SD02703",
-  "name": "Grey Embossed Velvet Cushion Cover",
-  "room": "living",
-  "type": "Cushion Covers",
-  "family": "Grey Embossed Velvet Cushion Cover",
-  "from": 740,
-  "mrp": false,
-  "note": "Grey, Velvet",
-  "image": "assets/img/products/52121512sd02703.jpg",
-  "source": "https://interio.com/product/grey-embossed-velvet-cushion-cover-52121512SD02703",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02703_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "52121512sd02456",
   "sku": "52121512SD02456",
   "name": "Jacquared Woven Polyester Cushion Cover",
@@ -13415,20 +13306,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "image": "assets/img/products/52121512sd02538.jpg",
   "source": "https://interio.com/product/khaki-striped-diamonds-knitted-cotton-cushion-cover-52121512SD02538",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02538_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
-  "id": "52121512sd02704",
-  "sku": "52121512SD02704",
-  "name": "Maroon Embossed Velvet Cushion Cover",
-  "room": "living",
-  "type": "Cushion Covers",
-  "family": "Maroon Embossed Velvet Cushion Cover",
-  "from": 740,
-  "mrp": false,
-  "note": "Maroon, Velvet",
-  "image": "assets/img/products/52121512sd02704.jpg",
-  "source": "https://interio.com/product/maroon-embossed-velvet-cushion-cover-52121512SD02704",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02704_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02610",
@@ -13499,20 +13376,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "image": "assets/img/products/52121512sd02690.jpg",
   "source": "https://interio.com/product/pink-frame-velvet-cushion-cover-52121512SD02690",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02690_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
-  "id": "52121512sd02694",
-  "sku": "52121512SD02694",
-  "name": "Pink Polka Dot Embroidery Cotton Cushion Cover",
-  "room": "living",
-  "type": "Cushion Covers",
-  "family": "Pink Polka Dot Embroidery Cotton Cushion Cover",
-  "from": 1123,
-  "mrp": false,
-  "note": "Pink, Cotton",
-  "image": "assets/img/products/52121512sd02694.jpg",
-  "source": "https://interio.com/product/pink-polka-dot-embroidery-cotton-cushion-cover-52121512SD02694",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02685_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02708",
@@ -13685,20 +13548,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "image": "assets/img/products/52121512sd02604.jpg",
   "source": "https://interio.com/product/yellow-grey-abstract-printed-polyester-cushion-cover-52121512SD02604",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02579_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
-  "id": "52121512sd02695",
-  "sku": "52121512SD02695",
-  "name": "Yellow Polka Dot Embroidery Cotton Cushion Cover",
-  "room": "living",
-  "type": "Cushion Covers",
-  "family": "Yellow Polka Dot Embroidery Cotton Cushion Cover",
-  "from": 1123,
-  "mrp": false,
-  "note": "Yellow, Cotton",
-  "image": "assets/img/products/52121512sd02695.jpg",
-  "source": "https://interio.com/product/yellow-polka-dot-embroidery-cotton-cushion-cover-52121512SD02695",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02694_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "52121512sd02681",
@@ -20109,34 +19958,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/a/r/artboard_2_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "56101522sd05185",
-  "sku": "56101522SD05185",
-  "name": "Relax Revolving Mesh Chair",
-  "room": "office",
-  "type": "Office Chairs",
-  "family": "Relax Revolving Mesh Chair",
-  "from": 7290,
-  "mrp": false,
-  "note": "1-Year Warranty",
-  "image": "assets/img/products/56101522sd05185.jpg",
-  "source": "https://interio.com/product/relax-revolving-chair-56101522SD05185",
-  "options": [
-   {
-    "id": "56101522sd05185",
-    "name": "Relax Revolving Chair",
-    "price": 7290
-   },
-   {
-    "id": "56101522sd05182",
-    "name": "Relax Revolving Chair",
-    "price": 7590
-   }
-  ],
-  "variants": 2,
-  "fromPrice": true,
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/6/56101522sd05185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "56101522sd04092",
   "sku": "56101522SD04092",
   "name": "Shine 360 Adjustable Height Revolving Chair",
@@ -22068,20 +21889,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/4/6/46171591sd00609_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "46171591sd00712",
-  "sku": "46171591SD00712",
-  "name": "Dream Box Steel Digital Home Locker",
-  "room": "storage",
-  "type": "Digital Lockers",
-  "family": "Dream Box 4.5-Litres Steel Digital Home Locker",
-  "from": 4790,
-  "mrp": false,
-  "note": "Shop Dream Box 4.5-Litres Steel Digital Home Locker1-Year + 6-Months Warranty, Electronic Lock, Pink Online. Get great d",
-  "image": "assets/img/products/46171591sd00712.jpg",
-  "source": "https://interio.com/product/dream-box-steel-digital-home-locker-GINT978",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/4/6/46171591sd00712_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "46171591sd00005",
   "sku": "46171591SD00005",
   "name": "E Swipe El Silver Digital Locker With Magnetic Card Access",
@@ -23051,39 +22858,6 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "variants": 5,
   "fromPrice": true,
   "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd01768_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
-  "id": "30161803sd02185",
-  "sku": "30161803SD02185",
-  "name": "Aceline® Premium 2-Door Steel Almirah",
-  "room": "storage",
-  "type": "Steel Almirahs",
-  "family": "Aceline® Premium 2-Door Steel Almirah",
-  "from": 36190,
-  "mrp": false,
-  "note": "1-Year Warranty, 1 Locker, 1 Drawer, 3 Shelves",
-  "image": "assets/img/products/30161803sd02185.jpg",
-  "source": "https://interio.com/product/aceline-premium-2-door-steel-almirah-textured-dusty-rose-30161803SD02185",
-  "options": [
-   {
-    "id": "30161803sd02185",
-    "name": "Aceline Premium 2-Door Steel Almirah Textured Dusty Rose",
-    "price": 36190
-   },
-   {
-    "id": "30161803sd02183",
-    "name": "Aceline Premium 2-Door Steel Almirah Textured Teal",
-    "price": 37190
-   },
-   {
-    "id": "30161803sd02184",
-    "name": "Aceline Premium 2-Door Steel Almirah Textured Berry Red",
-    "price": 37190
-   }
-  ],
-  "variants": 3,
-  "fromPrice": true,
-  "remoteImage": "https://interio.com/media/catalog/product/3/0/30161803sd02185_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "30161803sd01890",
