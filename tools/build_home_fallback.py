@@ -80,7 +80,8 @@ def apply(page_html, blocks):
 def main():
     path = ROOT / "index.html"
     s = path.read_text(encoding="utf-8")
-    s = re.sub(r"<noscript><ul>.*?</ul></noscript>", "", s, flags=re.S)  # drop previous blocks first
+    # Drop this script's previous blocks first. Only inside its own placeholders: other noscript
+    # lists on the page (the room-package links in the bundle grid) are hand-written and must stay.
     for key, placeholder in PLACEHOLDERS.items():
         opening = placeholder[:-len("</div>")]
         s = re.sub(re.escape(opening) + r"(?:<noscript>.*?</noscript>)?</div>", placeholder, s, flags=re.S)

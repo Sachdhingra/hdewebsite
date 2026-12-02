@@ -96,7 +96,7 @@
     }).slice(0, 60);
     list.innerHTML = hits.length ? hits.map(function (p) {
       return '<li><button type="button" class="pl-pick" data-id="' + esc(p.id) + '"><img src="' + esc(p.image) + '" alt="" loading="lazy" width="72" height="54">' +
-        "<span><b>" + esc(p.name) + "</b><small>" + esc(p.type || "") + " · " + (p.mrp ? "MRP " : "") + rupees(p.from) + "</small></span><em>Add</em></button></li>";
+        "<span><b>" + esc(p.name) + "</b><small>" + (p.type ? esc(p.type) + " · " : "") + (p.mrp ? "MRP " : "") + rupees(p.from) + "</small></span><em>Add</em></button></li>";
     }).join("") : '<li class="pl-none">No products match. Try another word.</li>';
   }
 
