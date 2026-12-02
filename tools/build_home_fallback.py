@@ -87,7 +87,7 @@ def main():
         s = re.sub(re.escape(opening) + r"(?:<noscript>.*?</noscript>)?</div>", placeholder, s, flags=re.S)
     blocks = home_fallback(catalogue())
     s = apply(s, blocks)
-    path.write_text(s, encoding="utf-8", newline="\r\n")  # the site files use CRLF
+    path.write_text(s, encoding="utf-8", newline="\n")  # the site files use LF (CRLF made the whole file change)
     print("homepage fallback: rooms, stores and %d featured products" % len(featured(catalogue())))
 
 
