@@ -143,7 +143,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Beleza King Size Wooden Bed with Hydraulic Storage",
   "from": 175667,
   "mrp": true,
-  "note": "No Warranty, Jewel, Engineered Wood",
+  "note": "Jewel, Engineered Wood",
   "image": "assets/img/products/upblzakmtg01.jpg",
   "source": "https://interio.com/product/upmods-beleza-king-size-engineered-wood-bed-with-hydraulic-storage-UPBLZAKMTG01",
   "remoteImage": "https://interio.com/media/catalog/product/u/p/upblzakmtg01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -351,7 +351,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Adria Engineered Wood Bedside Table",
   "from": 11642,
   "mrp": true,
-  "note": "No Warranty, Imperial Oak, Engineered Wood",
+  "note": "Imperial Oak, Engineered Wood",
   "image": "assets/img/products/56101719sd00028.jpg",
   "source": "https://interio.com/product/adria-engineered-wood-bedside-table-56101719SD00028",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101719sd00028_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -393,7 +393,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Apex Prelaminated Particle Board and MDF Board Bedside Table",
   "from": 12657,
   "mrp": true,
-  "note": "No Warranty, Cola Rain, Prelaminated Particle Board and MDF Board",
+  "note": "Cola Rain, Prelaminated Particle Board and MDF Board",
   "image": "assets/img/products/56101719sd00111.jpg",
   "source": "https://interio.com/product/apex-prelaminated-particle-board-and-mdf-board-bedside-table-56101719SD00111",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101719sd00111_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -449,7 +449,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Lean Solid Wood Bedside Table",
   "from": 9439,
   "mrp": true,
-  "note": "No Warranty, Brown, Acacia Wood",
+  "note": "Brown, Acacia Wood",
   "image": "assets/img/products/56101719sd00162.jpg",
   "source": "https://interio.com/product/lean-solid-wood-bedside-table-56101719SD00162",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101719sd00162_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -463,7 +463,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Madisson Bedside Table",
   "from": 12819,
   "mrp": true,
-  "note": "No Warranty, Camel Brown, Sheesham Wood",
+  "note": "Camel Brown, Sheesham Wood",
   "image": "assets/img/products/56101719sd00004.jpg",
   "source": "https://interio.com/product/madisson-bedside-table-56101719SD00004",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101719sd00004_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -574,7 +574,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Utopia Solid Wood Sheesham Bedside Table",
   "from": 16620,
   "mrp": true,
-  "note": "No Warranty, Natural Brown, Solid Wood Sheesham",
+  "note": "Natural Brown, Solid Wood Sheesham",
   "image": "assets/img/products/56101719sd00089.jpg",
   "source": "https://interio.com/product/utopia-solid-wood-sheesham-bedside-table-56101719SD00089",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101719sd00089_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -602,7 +602,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Adria Particle Board Dressing Table",
   "from": 22625,
   "mrp": true,
-  "note": "No Warranty, Imperial Oak, Particle Board",
+  "note": "Imperial Oak, Particle Board",
   "image": "assets/img/products/56101537sd00064.jpg",
   "source": "https://interio.com/product/adria-particle-board-dressing-table-56101537SD00064",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101537sd00064_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -630,7 +630,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Apex Prelaminated Particle Board and MDF Board Dressing Table",
   "from": 21689,
   "mrp": true,
-  "note": "No Warranty, Cola Rain, Prelaminated Particle Board and MDF Board",
+  "note": "Cola Rain, Prelaminated Particle Board and MDF Board",
   "image": "assets/img/products/56101537sd00081.jpg",
   "source": "https://interio.com/product/apex-prelaminated-particle-board-and-mdf-board-dressing-table-56101537sd00081",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101537sd00081_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -718,7 +718,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Utopia Rosewood Dresser",
   "from": 40795,
   "mrp": true,
-  "note": "No Warranty, Natural Brown, Rosewood (Sheesham)",
+  "note": "Natural Brown, Rosewood (Sheesham)",
   "image": "assets/img/products/56101537sd00073.jpg",
   "source": "https://interio.com/product/utopia-rosewood-dresser-56101537SD00073",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101537sd00073_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -7902,7 +7902,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Gracella King Size Wooden Bed with Hydraulic Storage",
   "from": 106239,
   "mrp": true,
-  "note": "No Warranty, Blue, Particle Board",
+  "note": "Blue, Particle Board",
   "image": "assets/img/products/56101515sd00850.jpg",
   "source": "https://interio.com/product/gracella-king-size-engineered-wood-bed-with-hydraulic-storage-56101515SD00850",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101515sd00850_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -8057,7 +8057,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mollie King Size Wooden Bed with Hydraulic Storage",
   "from": 110317,
   "mrp": true,
-  "note": "No Warranty, Blue, Particle Board",
+  "note": "Blue, Particle Board",
   "image": "assets/img/products/56101515sd00851.jpg",
   "source": "https://interio.com/product/mollie-king-size-engineered-wood-bed-with-hydraulic-storage-56101515SD00851",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101515sd00851_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -8071,7 +8071,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mollie Queen Size Wooden Bed with Hydraulic Storage",
   "from": 104050,
   "mrp": true,
-  "note": "No Warranty, Blue, Particle Board",
+  "note": "Blue, Particle Board",
   "image": "assets/img/products/56101515sd00852.jpg",
   "source": "https://interio.com/product/mollie-queen-size-engineered-wood-bed-with-hydraulic-storage-56101515SD00852",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101515sd00852_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -8300,7 +8300,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Trove King Size Engineered Wood Bed with Upholstered LED Headboard and Eco-Lift Up Hydraulic Storage",
   "from": 98371,
   "mrp": true,
-  "note": "No Warranty, Cinnamon, Particle Board",
+  "note": "Cinnamon, Particle Board",
   "image": "assets/img/products/uptrovekecohydb01.jpg",
   "source": "https://interio.com/product/trove-king-size-engineered-wood-bed-with-upholstered-led-headboard-and-eco-lift-up-hydraulic-storage-UPTROVEKECOHYDB01",
   "remoteImage": "https://interio.com/media/catalog/product/u/p/uptrovekecohydb01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -8314,7 +8314,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Beleza King Size Wooden Bed with Upholstered LED Headboard and Eco-Lift Up Hydraulic Storage",
   "from": 139080,
   "mrp": true,
-  "note": "No Warranty, Brown, Particle Board",
+  "note": "Brown, Particle Board",
   "image": "assets/img/products/upblzakecohydb01.jpg",
   "source": "https://interio.com/product/upmods-beleza-king-size-engineered-wood-bed-with-upholstered-led-headboard-and-eco-lift-up-hydraulic-storage-UPBLZAKECOHYDB01",
   "options": [
@@ -8346,7 +8346,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Beleza Queen Size Wooden Bed with Upholstered LED Headboard and Eco-Lift Up Hydraulic Storage",
   "from": 128561,
   "mrp": true,
-  "note": "No Warranty, Brown, Particle Board",
+  "note": "Brown, Particle Board",
   "image": "assets/img/products/upblzaqecohydb01.jpg",
   "source": "https://interio.com/product/upmods-beleza-queen-size-engineered-wood-bed-with-upholstered-led-headboard-and-eco-lift-up-hydraulic-storage-UPBLZAQECOHYDB01",
   "options": [
@@ -9007,7 +9007,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Stash King Size Wooden Bed with Eco-Lift Up Hydraulic Storage",
   "from": 105809,
   "mrp": true,
-  "note": "No Warranty, Sonoma Oak, Particle Board",
+  "note": "Sonoma Oak, Particle Board",
   "image": "assets/img/products/upstashkecohydb01.jpg",
   "source": "https://interio.com/product/upmods-stash-king-size-engineered-wood-bed-with-eco-lift-up-hydraulic-storage-UPSTASHKECOHYDB01",
   "remoteImage": "https://interio.com/media/catalog/product/u/p/upstashkecohydb01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9021,7 +9021,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Stash Queen Size Wooden Bed with Eco-Lift Up Hydraulic Storage",
   "from": 98029,
   "mrp": true,
-  "note": "No Warranty, Sonoma Oak, Particle Board",
+  "note": "Sonoma Oak, Particle Board",
   "image": "assets/img/products/upstashqecohydb01.jpg",
   "source": "https://interio.com/product/upmods-stash-queen-size-engineered-wood-bed-with-eco-lift-up-hydraulic-storage-UPSTASHQECOHYDB01",
   "remoteImage": "https://interio.com/media/catalog/product/u/p/upstashkecohydb01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9145,7 +9145,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Trove Queen Size Wooden Bed with Upholstered LED Headboard and Eco-Lift Up Hydraulic Storage",
   "from": 93596,
   "mrp": true,
-  "note": "No Warranty, Brown, Particle Board",
+  "note": "Brown, Particle Board",
   "image": "assets/img/products/uptroveqecohydb02.jpg",
   "source": "https://interio.com/product/upmods-trove-queen-size-engineered-wood-bed-with-upholstered-led-headboard-and-eco-lift-up-hydraulic-storage-UPTROVEQECOHYDB02",
   "options": [
@@ -9283,7 +9283,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Waltz Queen Size Solid Wood Bed",
   "from": 86877,
   "mrp": true,
-  "note": "No Warranty, Walnut, Sheesham Wood",
+  "note": "Walnut, Sheesham Wood",
   "image": "assets/img/products/56101515sd00536.jpg",
   "source": "https://interio.com/product/waltz-queen-size-solid-wood-bed-56101515SD00536",
   "remoteImage": "https://interio.com/media/catalog/product/5/6/56101515sd00536_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9463,7 +9463,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Zara 4 Seater Square Bar Table",
   "from": 26517,
   "mrp": true,
-  "note": "No Warranty, Brown, MDF",
+  "note": "Brown, MDF",
   "image": "assets/img/products/56101543sd00169.jpg",
   "source": "https://interio.com/product/zara-4-seater-square-bar-table-56101543SD00169",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00169_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9477,7 +9477,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Opulent V2 Wooden Buffet Table",
   "from": 88111,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101543sd00381.jpg",
   "source": "https://interio.com/product/opulent-v2-wooden-buffet-table-56101543sd00381",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00381_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9505,7 +9505,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ingrid V2 Solidwood Large Dining Bench",
   "from": 22544,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101522sd05386.jpg",
   "source": "https://interio.com/product/ingrid-v2-solidwood-large-dining-bench-56101522SD05386",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05386_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9519,7 +9519,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ingrid V2 Solidwood Small Dining Bench",
   "from": 17001,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101522sd05385.jpg",
   "source": "https://interio.com/product/ingrid-v2-solidwood-small-dining-bench-56101522SD05385",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05385_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9547,7 +9547,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Aline Fabric Dining Chair (Set of 2)",
   "from": 21584,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/aliendinchr.jpg",
   "source": "https://interio.com/product/alien-fabric-dining-chair-set-of-2-ALIENDINCHR",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05525_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9561,7 +9561,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Allure Fabric Dining Chair (Set of 2)",
   "from": 14008,
   "mrp": true,
-  "note": "No Warranty, Brownish Black, Rubberwood",
+  "note": "Brownish Black, Rubberwood",
   "image": "assets/img/products/dinchr080.jpg",
   "source": "https://interio.com/product/allure-fabric-dining-chair-set-of-2-DINCHR080",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr080_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9575,7 +9575,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Atlantis Fabric Dining Chair (Set of 2)",
   "from": 23558,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/atlantis01.jpg",
   "source": "https://interio.com/product/atlantis-fabric-dining-chair-set-of-2-ATLANTIS01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/a/t/atlantis01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9589,7 +9589,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Aurelia Leatherette Dining Chair (Set of 2)",
   "from": 20348,
   "mrp": true,
-  "note": "No Warranty, Grey, Mild Steel",
+  "note": "Grey, Mild Steel",
   "image": "assets/img/products/dinchr079.jpg",
   "source": "https://interio.com/product/aurelia-metal-dining-chair-DINCHR079",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr079_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9644,7 +9644,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cesar Fabric Dining Chair (Set of 2)",
   "from": 20602,
   "mrp": true,
-  "note": "No Warranty, Walnut, Sheesham Wood",
+  "note": "Walnut, Sheesham Wood",
   "image": "assets/img/products/dinchr090.jpg",
   "source": "https://interio.com/product/cesar-dining-chair-DINCHR090",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr090_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9658,7 +9658,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Creamtreat Leatherette Dining Chair (Set of 2)",
   "from": 31068,
   "mrp": true,
-  "note": "No Warranty, Ivory, Metal",
+  "note": "Ivory, Metal",
   "image": "assets/img/products/dinchr052.jpg",
   "source": "https://interio.com/product/creamtreat-leatherette-dining-chair-set-of-2-dinchr052",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr052_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9672,7 +9672,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Diner Fabric Dining Chair (Set of 2)",
   "from": 16438,
   "mrp": true,
-  "note": "No Warranty, Espresso, Rubberwood",
+  "note": "Espresso, Rubberwood",
   "image": "assets/img/products/diner01.jpg",
   "source": "https://interio.com/product/diner-fabric-dining-chair-set-of-2-DINER01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/diner01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9686,7 +9686,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ebony Leatherette Dining Chair (Set of 2)",
   "from": 15222,
   "mrp": true,
-  "note": "No Warranty, Beige, Rubberwood",
+  "note": "Beige, Rubberwood",
   "image": "assets/img/products/dinchr015.jpg",
   "source": "https://interio.com/product/ebony-leatherette-dining-chair-set-of-2-DINCHR015",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr015_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9714,7 +9714,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Fortune NX Fabric Dining Chair (Set of 2)",
   "from": 29372,
   "mrp": true,
-  "note": "No Warranty, Blue, Metal",
+  "note": "Blue, Metal",
   "image": "assets/img/products/dinchr094.jpg",
   "source": "https://interio.com/product/fortune-nx-fabric-dining-chair-set-of-2-DINCHR094",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr094_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9728,7 +9728,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Garnet Fabric Dining Chair (Set of 2)",
   "from": 21584,
   "mrp": true,
-  "note": "No Warranty, Brown, Rubberwood",
+  "note": "Brown, Rubberwood",
   "image": "assets/img/products/garnetdinchr.jpg",
   "source": "https://interio.com/product/garnet-fabric-dining-chair-set-of-2-GARNETDINCHR",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05524_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9742,7 +9742,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Grace Fabric Dining Chair (Set of 2)",
   "from": 20184,
   "mrp": true,
-  "note": "No Warranty, Mustard, Rubberwood",
+  "note": "Mustard, Rubberwood",
   "image": "assets/img/products/grace01.jpg",
   "source": "https://interio.com/product/grace-fabric-dining-chair-set-of-2-GRACE01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05379_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9756,7 +9756,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Honey Fabric Dining Chair (Set of 2)",
   "from": 17244,
   "mrp": true,
-  "note": "No Warranty, Cappuccino, Rubberwood",
+  "note": "Cappuccino, Rubberwood",
   "image": "assets/img/products/dinchr055.jpg",
   "source": "https://interio.com/product/honey-fabric-dining-chair-set-of-2-dinchr055",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr055_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9770,7 +9770,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ingrid V2 Fabric Dining Chair (Set of 2)",
   "from": 33260,
   "mrp": true,
-  "note": "No Warranty, Dark Brown, Sheesham Wood",
+  "note": "Dark Brown, Sheesham Wood",
   "image": "assets/img/products/dinchr141.jpg",
   "source": "https://interio.com/product/ingrid-v2-fabric-dining-chair-set-of-2-DINCHR141",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr141_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9812,7 +9812,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Leon Fabric Dining Chair (Set of 2)",
   "from": 38748,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/leon01.jpg",
   "source": "https://interio.com/product/leon-fabric-dining-chair-set-of-2-LEON01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/l/e/leon01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9826,7 +9826,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "LisaV2 Fabric Dining Chair (Set of 2)",
   "from": 17642,
   "mrp": true,
-  "note": "No Warranty, Brown, Rubberwood",
+  "note": "Brown, Rubberwood",
   "image": "assets/img/products/lisav201.jpg",
   "source": "https://interio.com/product/lisav2-fabric-dining-chair-set-of-2-LISAV201",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/l/i/lisav201_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9840,7 +9840,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Luxus Fabric Dining Chair (Set of 2)",
   "from": 45472,
   "mrp": true,
-  "note": "No Warranty, Black, Metal",
+  "note": "Black, Metal",
   "image": "assets/img/products/luxusdinchr.jpg",
   "source": "https://interio.com/product/luxus-fabric-dining-chair-set-of-2-LUXUSDINCHR",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05457_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9854,7 +9854,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Lyon Fabric Dining Chair (Set of 2)",
   "from": 24804,
   "mrp": true,
-  "note": "No Warranty, Blue, Rubberwood",
+  "note": "Blue, Rubberwood",
   "image": "assets/img/products/lyon01.jpg",
   "source": "https://interio.com/product/lyon-fabric-dining-chair-set-of-2-LYON01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05377_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9868,7 +9868,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Magnitude Fabric Dining Chair (Set of 2)",
   "from": 23338,
   "mrp": true,
-  "note": "No Warranty, Brown, Rubberwood",
+  "note": "Brown, Rubberwood",
   "image": "assets/img/products/magnitude01.jpg",
   "source": "https://interio.com/product/magnitude-fabric-dining-chair-set-of-2-MAGNITUDE01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/m/a/magnitude01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9882,7 +9882,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mangum Synthetic Leather Dining Chair (Set of 2)",
   "from": 19520,
   "mrp": true,
-  "note": "No Warranty, Espresso, Rubberwood",
+  "note": "Espresso, Rubberwood",
   "image": "assets/img/products/magnum01.jpg",
   "source": "https://interio.com/product/mangum-synthetic-leather-dining-chair-set-of-2-MAGNUM01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/m/a/magnum01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9896,7 +9896,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Marcelli Fabric Dining Chair (Set of 2)",
   "from": 30898,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/marcelli01.jpg",
   "source": "https://interio.com/product/marcelli-fabric-dining-chair-set-of-2-MARCELLI01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/m/a/marcelli01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9938,7 +9938,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Opulent Advance PVC Dining Chair (Set of 2)",
   "from": 31454,
   "mrp": true,
-  "note": "No Warranty, Beige, Rubberwood",
+  "note": "Beige, Rubberwood",
   "image": "assets/img/products/dinchr095.jpg",
   "source": "https://interio.com/product/opulent-advance-pvc-dining-chair-set-of-2-DINCHR095",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr095_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9952,7 +9952,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pause Fabric Dining Chair (Set of 2)",
   "from": 17846,
   "mrp": true,
-  "note": "No Warranty, Mahogany, Rubberwood",
+  "note": "Mahogany, Rubberwood",
   "image": "assets/img/products/dinchr069.jpg",
   "source": "https://interio.com/product/pause-fabric-dining-chair-set-of-2-dinchr069",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr069_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -9994,7 +9994,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Radiance NX Leatherette Dining Chair (Set of 2)",
   "from": 26000,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/dinchr012.jpg",
   "source": "https://interio.com/product/radiance-nx-leatherette-dining-chair-set-of-2-dinchr012",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr012_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10022,7 +10022,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Swish Fabric Dining Chair (Set of 2)",
   "from": 19522,
   "mrp": true,
-  "note": "No Warranty, Mahogany, Rubberwood",
+  "note": "Mahogany, Rubberwood",
   "image": "assets/img/products/dinchr034.jpg",
   "source": "https://interio.com/product/swish-fabric-dining-chair-set-of-2-dinchr034",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr034_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10097,7 +10097,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Trento Micro Fiber Dining Chair (Set of 2)",
   "from": 41154,
   "mrp": true,
-  "note": "No Warranty, Black, Metal",
+  "note": "Black, Metal",
   "image": "assets/img/products/trentodinchr.jpg",
   "source": "https://interio.com/product/trento-micro-fiber-dining-chair-set-of-2-TRENTODINCHR",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05458_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10111,7 +10111,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tuscany NX PVC Dining Chair",
   "from": 28708,
   "mrp": true,
-  "note": "No Warranty, Cappuccino, Metal",
+  "note": "Cappuccino, Metal",
   "image": "assets/img/products/dinchr139.jpg",
   "source": "https://interio.com/product/tuscany-nx-pvc-dining-chair-DINCHR139",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/d/i/dinchr139_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10422,7 +10422,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ace Pro 4-Seater Solid Rubberwood Square Dining Set",
   "from": 40272,
   "mrp": true,
-  "note": "No Warranty, Dark Wood, Wood",
+  "note": "Dark Wood, Wood",
   "image": "assets/img/products/56101543sd00226.jpg",
   "source": "https://interio.com/product/ace-pro-4-seater-wooden-square-dining-set-56101543sd00226",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00226_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10450,7 +10450,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Estana 4-Seater Solid Rubberwood Rectangular Dining Set",
   "from": 38540,
   "mrp": true,
-  "note": "No Warranty, Wood",
+  "note": "Wood",
   "image": "assets/img/products/56101543sd00004.jpg",
   "source": "https://interio.com/product/estana-4-seater-wooden-rectangular-dining-set-56101543sd00004",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00004_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10517,7 +10517,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Garnet Rectangular 6 Seater Solid Wood Dining Set",
   "from": 108065,
   "mrp": true,
-  "note": "No Warranty, Walnut, Wood",
+  "note": "Walnut, Wood",
   "image": "assets/img/products/garnetset01.jpg",
   "source": "https://interio.com/product/garnet-rectangular-6-seater-solid-wood-dining-set-GARNETSET01",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/g/a/garnetset01_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10545,7 +10545,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Oregano Rectangular 4-Seater Solid Wood Dining Set",
   "from": 48688,
   "mrp": true,
-  "note": "No Warranty, Grey, Wood",
+  "note": "Grey, Wood",
   "image": "assets/img/products/56101543sd00346.jpg",
   "source": "https://interio.com/product/oregano-rectangular-4-seater-solid-wood-dining-set-56101543SD00346",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00346_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10559,7 +10559,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tasha 4 Seater Square Solidwood Dining Set",
   "from": 68515,
   "mrp": true,
-  "note": "No Warranty, Brown, Pinewood",
+  "note": "Brown, Pinewood",
   "image": "assets/img/products/tasha4sds.jpg",
   "source": "https://interio.com/product/tasha-4-seater-square-solidwood-dining-set-TASHA4SDS",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/t/a/tasha4sds_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10629,7 +10629,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Aclectic 4-Seater Engineered Wood Rectangular Dining Table",
   "from": 28253,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00202.jpg",
   "source": "https://interio.com/product/aclectic-4-seater-engineered-wood-rectangular-dining-table-56101543SD00202",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00202_02_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10713,7 +10713,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Amber 6-Seater Engineered Wood Rectangular Dining Table",
   "from": 33138,
   "mrp": true,
-  "note": "No Warranty, Cappuccino, Rubberwood",
+  "note": "Cappuccino, Rubberwood",
   "image": "assets/img/products/56101543sd00122.jpg",
   "source": "https://interio.com/product/amber-6-seater-engineered-wood-rectangular-dining-table-56101543sd00122",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00122_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10755,7 +10755,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Atlanta Plus 6-Seater Rubber Wood Rectangular Dining Table",
   "from": 42205,
   "mrp": true,
-  "note": "No Warranty, Dark Brown, Solid Rubberwood",
+  "note": "Dark Brown, Solid Rubberwood",
   "image": "assets/img/products/56101543sd00194.jpg",
   "source": "https://interio.com/product/atlanta-plus-6-seater-rubber-wood-rectangular-dining-table-56101543sd00194",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00194_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10769,7 +10769,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Atlantis 6 Seater Solidwood Rectangular Dining Table",
   "from": 34345,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56101543sd00352.jpg",
   "source": "https://interio.com/product/atlantis-6-seater-solidwood-rectangular-dining-table-56101543SD00352",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00352_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10783,7 +10783,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Atlas 6 Seater Glass Rectangular Dining Table",
   "from": 54752,
   "mrp": true,
-  "note": "No Warranty, Clear Glass, Mild Steel",
+  "note": "Clear Glass, Mild Steel",
   "image": "assets/img/products/56101543sd00358.jpg",
   "source": "https://interio.com/product/atlas-6-seater-glass-rectangular-dining-table-56101543SD00358",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00358_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10913,7 +10913,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Dinex 4-to-6 Seater Extendable Dining Table",
   "from": 40981,
   "mrp": true,
-  "note": "No Warranty, High Gloss Gordion, Mild Steel",
+  "note": "High Gloss Gordion, Mild Steel",
   "image": "assets/img/products/56101543sd00372.jpg",
   "source": "https://interio.com/product/dinex-4-to-6-seater-extendable-dining-table-56101543SD00372",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00372_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10927,7 +10927,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Dinex 6-to-8 Seater Extendable Dining Table",
   "from": 43429,
   "mrp": true,
-  "note": "No Warranty, High Gloss Gordion, Mild Steel",
+  "note": "High Gloss Gordion, Mild Steel",
   "image": "assets/img/products/56101543sd00379.jpg",
   "source": "https://interio.com/product/dinex-6-to-8-seater-extendable-dining-table-56101543SD00379",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00379_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10941,7 +10941,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Dinex 6 Seater Rectangular Engineered Wood Dining Table",
   "from": 30164,
   "mrp": true,
-  "note": "No Warranty, High Gloss Lidya, Mild Steel",
+  "note": "High Gloss Lidya, Mild Steel",
   "image": "assets/img/products/56101543sd00371.jpg",
   "source": "https://interio.com/product/dinex-6-seater-rectangular-engineered-wood-dining-table-56101543SD00371",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00371_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -10955,7 +10955,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Elixir 4-Seater Marble Circular Dining Table",
   "from": 111620,
   "mrp": true,
-  "note": "No Warranty, Walnut, Ashwood",
+  "note": "Walnut, Ashwood",
   "image": "assets/img/products/56101543sd00173.jpg",
   "source": "https://interio.com/product/elixir-4-seater-marble-circular-dining-table-56101543sd00173",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00173_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11068,7 +11068,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Garnet 6-Seater Solid Wood Rectangular Dining Table",
   "from": 43313,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56101543sd00413.jpg",
   "source": "https://interio.com/product/garnet-6-seater-solid-wood-rectangular-dining-table-56101543SD00413",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00413_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11082,7 +11082,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Grace 6-Seater Rubber Wood Rectangular Dining Table",
   "from": 36693,
   "mrp": true,
-  "note": "No Warranty, Brown, Rubberwood",
+  "note": "Brown, Rubberwood",
   "image": "assets/img/products/56101543sd00368.jpg",
   "source": "https://interio.com/product/grace-6-seater-rubber-wood-rectangular-dining-table-56101543SD00368",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00368_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11096,7 +11096,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Grande Advance 4-Seater Sheesham Wood Rectangular Dining Table",
   "from": 40503,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101543sd00243.jpg",
   "source": "https://interio.com/product/grande-advance-4-seater-sheesham-wood-rectangular-dining-table-56101543SD00243",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/6/1/6101543sd00243_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11110,7 +11110,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Grande Advance 6-Seater Sheesham Wood Rectangular Dining Table",
   "from": 55044,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101543sd00244.jpg",
   "source": "https://interio.com/product/grande-advance-6-seater-sheesham-wood-rectangular-dining-table-56101543SD00244",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00244_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11157,7 +11157,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Jack 6-Seater Engineered Wood Rectangular Dining Table",
   "from": 23603,
   "mrp": true,
-  "note": "No Warranty, Brownish Black, MDF",
+  "note": "Brownish Black, MDF",
   "image": "assets/img/products/56101543sd00017.jpg",
   "source": "https://interio.com/product/jack-6-seater-engineered-wood-rectangular-dining-table-56101543sd00017",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00017_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11171,7 +11171,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Leo V2 6 Seater Solid Wood Rectangular Dining Table",
   "from": 35299,
   "mrp": true,
-  "note": "No Warranty, Indian Mahogany, Rubberwood",
+  "note": "Indian Mahogany, Rubberwood",
   "image": "assets/img/products/56101543sd00345.jpg",
   "source": "https://interio.com/product/leo-v2-6-seater-solid-wood-rectangular-dining-table-56101543SD00345",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00345_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11185,7 +11185,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Leon 8 Seater Tinted Glass Rectangular Dining Table",
   "from": 45902,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56101543sd00355.jpg",
   "source": "https://interio.com/product/leon-8-seater-tinted-glass-rectangular-dining-table-56101543SD00355",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00355_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11199,7 +11199,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Luxus 68 6-to-8 Seater Extendable Dining Table",
   "from": 133822,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00407.jpg",
   "source": "https://interio.com/product/luxus-68-6-to-8-seater-extendable-dining-table-56101543SD00407",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00407_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11213,7 +11213,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Lyon 4-Seater Rubber Wood Rectangular Dining Table",
   "from": 33355,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56101543sd00366.jpg",
   "source": "https://interio.com/product/lyon-4-seater-rubber-wood-rectangular-dining-table-56101543SD00366",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00366_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11227,7 +11227,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Magnitude 8 Seater Solid Wood Rectangular Dining Table",
   "from": 39188,
   "mrp": true,
-  "note": "No Warranty, Mahogany, Rubberwood",
+  "note": "Mahogany, Rubberwood",
   "image": "assets/img/products/56101543sd00349.jpg",
   "source": "https://interio.com/product/magnitude-8-seater-solid-wood-rectangular-dining-table-56101543SD00349",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00349_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11241,7 +11241,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Magnum 6 Seater Solid Wood Rectangular Dining Table",
   "from": 41536,
   "mrp": true,
-  "note": "No Warranty, Espresso, Rubberwood",
+  "note": "Espresso, Rubberwood",
   "image": "assets/img/products/56101543sd00348.jpg",
   "source": "https://interio.com/product/magnum-6-seater-solid-wood-rectangular-dining-table-56101543SD00348",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00348_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11255,7 +11255,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Marcelli 8 Seater Rectangular Solidwood Dining Table",
   "from": 36693,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56101543sd00354.jpg",
   "source": "https://interio.com/product/marcelli-8-seater-rectangular-solidwood-dining-table-56101543SD00354",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00354_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11269,7 +11269,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mod Knight 6-Seater Tempered Glass Rectangular Dining Table",
   "from": 32088,
   "mrp": true,
-  "note": "No Warranty, Black, Tempered Glass",
+  "note": "Black, Tempered Glass",
   "image": "assets/img/products/56101543sd00010.jpg",
   "source": "https://interio.com/product/mod-knight-6-seater-tempered-glass-rectangular-dining-table-56101543sd00010",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00010_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11283,7 +11283,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Mysterio 6-Seater Engineered Wood Rectangular Dining Table with Storage",
   "from": 50832,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00405.jpg",
   "source": "https://interio.com/product/mysterio-6-seater-engineered-wood-rectangular-dining-table-with-storage-56101543SD00405",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00405_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11297,7 +11297,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Upmods Mysterio 8-Seater Engineered Wood Rectangular Dining Table with Storage",
   "from": 56048,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00406.jpg",
   "source": "https://interio.com/product/mysterio-8-seater-engineered-wood-rectangular-dining-table-with-storage-56101543SD00406",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00406_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11311,7 +11311,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Onyx 6-Seater Engineered Wood Rectangular Dining Table",
   "from": 33138,
   "mrp": true,
-  "note": "No Warranty, Cappuccino, Rubberwood",
+  "note": "Cappuccino, Rubberwood",
   "image": "assets/img/products/56101543sd00121.jpg",
   "source": "https://interio.com/product/onyx-6-seater-engineered-wood-rectangular-dining-table-56101543sd00121",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00121_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11325,7 +11325,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Opulent V2 6-Seater Wooden Rectangular Dining Table",
   "from": 64079,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101543sd00380.jpg",
   "source": "https://interio.com/product/opulent-v2-6-seater-wooden-rectangular-dining-table-56101543sd00380",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00380_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11367,7 +11367,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Plenteous 6 Seater Rectangular Dining Table – Sheesham Wood Top with Metal Base",
   "from": 75545,
   "mrp": true,
-  "note": "No Warranty, Brown, Sheesham Wood",
+  "note": "Brown, Sheesham Wood",
   "image": "assets/img/products/56101543sd00347.jpg",
   "source": "https://interio.com/product/plenteous-6-seater-rectangular-dining-table-sheesham-wood-top-with-metal-base-56101543SD00347",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00347_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11395,7 +11395,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Renaissance 6 Seater Ceramic Glass Rectangular Dining Table",
   "from": 90878,
   "mrp": true,
-  "note": "No Warranty, Cappuccino",
+  "note": "Cappuccino",
   "image": "assets/img/products/56101543sd00130.jpg",
   "source": "https://interio.com/product/renaissance-6-seater-dining-table-56101543SD00130",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00130_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11409,7 +11409,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Salt and Pepper NX 4-to-6 Seater Glass & Engineered Wood Dining Table",
   "from": 78567,
   "mrp": true,
-  "note": "No Warranty, Black, Metal",
+  "note": "Black, Metal",
   "image": "assets/img/products/56101543sd00214.jpg",
   "source": "https://interio.com/product/salt-and-pepper-nx-4-to-6-seater-glass-engineered-wood-dining-table-56101543sd00214",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00214_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11423,7 +11423,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Silica 4 Seater Tinted Toughened Glass Rectangular Dining Table",
   "from": 28189,
   "mrp": true,
-  "note": "No Warranty, Black, Metal",
+  "note": "Black, Metal",
   "image": "assets/img/products/56101543sd00374.jpg",
   "source": "https://interio.com/product/silica-4-seater-tinted-toughened-glass-rectangular-dining-table-56101543SD00374",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00374_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11437,7 +11437,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Silica 4 Seater Toughened Glass Rectangular Dining Table",
   "from": 21309,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00239.jpg",
   "source": "https://interio.com/product/silica-4-seater-toughened-glass-rectangular-dining-table-56101543SD00239",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00239_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11451,7 +11451,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Silica 6 Seater Tinted Toughened Glass Rectangular Dining Table",
   "from": 32335,
   "mrp": true,
-  "note": "No Warranty, Black, Metal",
+  "note": "Black, Metal",
   "image": "assets/img/products/56101543sd00375.jpg",
   "source": "https://interio.com/product/silica-6-seater-tinted-toughened-glass-rectangular-dining-table-56101543SD00375",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00375_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11465,7 +11465,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Silica 6 Seater Toughened Glass Rectangular Dining Table",
   "from": 24334,
   "mrp": true,
-  "note": "No Warranty, Black, Glass",
+  "note": "Black, Glass",
   "image": "assets/img/products/56101543sd00240.jpg",
   "source": "https://interio.com/product/silica-6-seater-toughened-glass-rectangular-dining-table-56101543SD00240",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00240_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11534,7 +11534,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tasha 4 Seater Square Solidwood Dining Table",
   "from": 24463,
   "mrp": true,
-  "note": "No Warranty, Brown, Pinewood",
+  "note": "Brown, Pinewood",
   "image": "assets/img/products/56101543sd00362.jpg",
   "source": "https://interio.com/product/tasha-4-seater-solid-wood-square-dining-table-56101543SD00362",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00362_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11548,7 +11548,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Terrene 6-Seater Marble Rectangular Dining Table",
   "from": 93682,
   "mrp": true,
-  "note": "No Warranty, Beige, Marble",
+  "note": "Beige, Marble",
   "image": "assets/img/products/56101543sd00026.jpg",
   "source": "https://interio.com/product/terrene-6-seater-marble-rectangular-dining-table-56101543sd00026",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00026_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11562,7 +11562,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Trento 46 4-to-6 Seater Extendable Dining Table",
   "from": 135117,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101543sd00408.jpg",
   "source": "https://interio.com/product/trento-46-4-to-6-seater-extendable-dining-table-56101543SD00408",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00408_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11576,7 +11576,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Wonder 6 Seater Dining Table",
   "from": 75778,
   "mrp": true,
-  "note": "No Warranty, Ivory, Mild Steel",
+  "note": "Ivory, Mild Steel",
   "image": "assets/img/products/56101543sd00126.jpg",
   "source": "https://interio.com/product/wonder-6-seater-dining-table-56101543SD00126",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101543sd00126_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11740,7 +11740,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Bloom Rubberwood Coffee Table",
   "from": 37672,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56121403sd00042.jpg",
   "source": "https://interio.com/product/bloom-rubberwood-coffee-table-56121403SD00042",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00042_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11754,7 +11754,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Caferia Fiber Glass Coffee Table",
   "from": 28637,
   "mrp": true,
-  "note": "No Warranty, Black, Fiber Glass",
+  "note": "Black, Fiber Glass",
   "image": "assets/img/products/56121403sd00035.jpg",
   "source": "https://interio.com/product/caferia-fiber-glass-coffee-table-56121403SD00035",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00035_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11768,7 +11768,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Concord Coffee Table",
   "from": 70266,
   "mrp": true,
-  "note": "No Warranty, White, Engineered Wood",
+  "note": "White, Engineered Wood",
   "image": "assets/img/products/56121403sd00182.jpg",
   "source": "https://interio.com/product/concord-coffee-table-56121403SD00182",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00182_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11908,7 +11908,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Gayle Tempered Glass Coffee Table",
   "from": 26677,
   "mrp": true,
-  "note": "No Warranty, Black, Tempered Glass",
+  "note": "Black, Tempered Glass",
   "image": "assets/img/products/56121403sd00032.jpg",
   "source": "https://interio.com/product/gayle-tempered-glass-coffee-table-56121403SD00032",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00032_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11964,7 +11964,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Jaxon Compact Lift-Top Coffee Table with Hidden Storage",
   "from": 14758,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Wood",
+  "note": "Remini Walnut, Wood",
   "image": "assets/img/products/56121403sd00310.jpg",
   "source": "https://interio.com/product/jaxon-compact-lift-top-coffee-table-with-hidden-storage-56121403SD00310",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00310_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -11978,7 +11978,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Jaxon Large Convertible Coffee Table",
   "from": 25868,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Wood",
+  "note": "Remini Walnut, Wood",
   "image": "assets/img/products/56121403sd00311.jpg",
   "source": "https://interio.com/product/jaxon-large-convertible-coffee-table-56121403SD00311",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00311_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12076,7 +12076,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Milee Engineered Wood Coffee Table",
   "from": 30677,
   "mrp": true,
-  "note": "No Warranty, Gordion, Engineered Wood",
+  "note": "Gordion, Engineered Wood",
   "image": "assets/img/products/56121403sd00313.jpg",
   "source": "https://interio.com/product/milee-engineered-wood-coffee-table-56121403SD00313",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00313_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12090,7 +12090,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mocha Engineered Wood Rectangular Coffee Table",
   "from": 16836,
   "mrp": true,
-  "note": "No Warranty, Walnut, MDF",
+  "note": "Walnut, MDF",
   "image": "assets/img/products/56121403sd00341.jpg",
   "source": "https://interio.com/product/mocha-engineered-wood-rectangular-coffee-table-56121403SD00341",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00341_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12132,7 +12132,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Nefer Engineered Wood Coffee Table",
   "from": 18887,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Engineered Wood",
+  "note": "Remini Walnut, Engineered Wood",
   "image": "assets/img/products/56121403sd00260.jpg",
   "source": "https://interio.com/product/nefer-engineered-wood-coffee-table-56121403SD00260",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00260_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12202,7 +12202,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Osaka Small Engineered Wood Coffee Table",
   "from": 14206,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Prelaminated Particle Board",
+  "note": "Remini Walnut, Prelaminated Particle Board",
   "image": "assets/img/products/56121403sd00210.jpg",
   "source": "https://interio.com/product/osaka-small-engineered-wood-coffee-table-56121403SD00210",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00210_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12272,7 +12272,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Reson Engineered Wood Coffee Table",
   "from": 12935,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Engineered Wood",
+  "note": "Remini Walnut, Engineered Wood",
   "image": "assets/img/products/56121403sd00275.jpg",
   "source": "https://interio.com/product/reson-engineered-wood-coffee-table-56121403SD00275",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00275_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12356,7 +12356,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Travit Engineered Wood Coffee Table",
   "from": 12437,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Engineered Wood",
+  "note": "Remini Walnut, Engineered Wood",
   "image": "assets/img/products/56121403sd00273.jpg",
   "source": "https://interio.com/product/travit-engineered-wood-coffee-table-56121403SD00273",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00273_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12384,7 +12384,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Console Cabinet",
   "from": 37853,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00263.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-console-cabinet-56101505SD00263",
   "options": [
@@ -12460,7 +12460,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Bloom Rubberwood Corner Table",
   "from": 24530,
   "mrp": true,
-  "note": "No Warranty, Walnut, Rubberwood",
+  "note": "Walnut, Rubberwood",
   "image": "assets/img/products/56121403sd00005.jpg",
   "source": "https://interio.com/product/bloom-rubberwood-corner-table-56121403SD00005",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00005_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12516,7 +12516,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Frappe Solidwood Corner Table",
   "from": 12842,
   "mrp": true,
-  "note": "No Warranty, Black, Solid Wood",
+  "note": "Black, Solid Wood",
   "image": "assets/img/products/56121403sd00299.jpg",
   "source": "https://interio.com/product/frappe-solidwood-corner-table-56121403SD00299",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00299_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12558,7 +12558,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Herb Tempered Glass Corner Table",
   "from": 18161,
   "mrp": true,
-  "note": "No Warranty, Walnut, Tempered Glass",
+  "note": "Walnut, Tempered Glass",
   "image": "assets/img/products/56121403sd00330.jpg",
   "source": "https://interio.com/product/herb-tempered-glass-corner-table-56121403SD00330",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00330_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12572,7 +12572,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Jaxon Corner Table – Compact Storage Unit with Cable Organizer",
   "from": 3898,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Wood",
+  "note": "Remini Walnut, Wood",
   "image": "assets/img/products/56121403sd00316.jpg",
   "source": "https://interio.com/product/jaxon-corner-table-compact-storage-unit-with-cable-organizer-56121403SD00316",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00316_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12628,7 +12628,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Milee Enginnered Wood Corner Table with Cable Management",
   "from": 4975,
   "mrp": true,
-  "note": "No Warranty, Gordion, Prelaminated Particle Board",
+  "note": "Gordion, Prelaminated Particle Board",
   "image": "assets/img/products/56121403sd00314.jpg",
   "source": "https://interio.com/product/milee-enginnered-wood-corner-table-with-cable-management-56121403SD00314",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00314_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12642,7 +12642,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mocha Engineered Wood Round Corner Table",
   "from": 9161,
   "mrp": true,
-  "note": "No Warranty, Walnut, MDF",
+  "note": "Walnut, MDF",
   "image": "assets/img/products/56121403sd00342.jpg",
   "source": "https://interio.com/product/mocha-engineered-wood-round-corner-table-56121403SD00342",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00342_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12670,7 +12670,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Nebue Engineered Wood Corner Tabless",
   "from": 11029,
   "mrp": true,
-  "note": "No Warranty, Remini Walnut, Engineered Wood",
+  "note": "Remini Walnut, Engineered Wood",
   "image": "assets/img/products/56121403sd00272.jpg",
   "source": "https://interio.com/product/nebue-engineered-wood-corner-tabless-56121403SD00272",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00272_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12823,7 +12823,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "12x20 Cotton Rectangle Cushion Cover (Stripe)",
   "from": 866,
   "mrp": true,
-  "note": "No Warranty, White & Grey, Cotton",
+  "note": "White & Grey, Cotton",
   "image": "assets/img/products/52121512sd02000.jpg",
   "source": "https://interio.com/product/12x20-cotton-rectangle-cushion-cover-stripe-52121512SD02000",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02000_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12851,7 +12851,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "16x16 Cotton Square Cushion Cover",
   "from": 609,
   "mrp": true,
-  "note": "No Warranty, Green, Cotton",
+  "note": "Green, Cotton",
   "image": "assets/img/products/52121512sd01975.jpg",
   "source": "https://interio.com/product/16x16-cotton-square-cushion-cover-52121512SD01975",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd01975_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12907,7 +12907,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "18x18 Chenille Square Cushion Cover",
   "from": 526,
   "mrp": true,
-  "note": "No Warranty, Beige, Chenille",
+  "note": "Beige, Chenille",
   "image": "assets/img/products/52121512sd02005.jpg",
   "source": "https://interio.com/product/18x18-chenille-square-cushion-cover-52121512SD02005",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02005_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12921,7 +12921,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "18x18 Cotton Square Cushion Cover (White Loop)",
   "from": 474,
   "mrp": true,
-  "note": "No Warranty, White & Black, Cotton",
+  "note": "White & Black, Cotton",
   "image": "assets/img/products/52121512sd02016.jpg",
   "source": "https://interio.com/product/18x18-cotton-square-cushion-cover-white-loop-52121512SD02016",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02016_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12935,7 +12935,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "18x18 Velvet Square Cushion Cover",
   "from": 433,
   "mrp": true,
-  "note": "No Warranty, Grey, Velvet",
+  "note": "Grey, Velvet",
   "image": "assets/img/products/52121512sd02003.jpg",
   "source": "https://interio.com/product/18x18-velvet-square-cushion-cover-52121512SD02003",
   "options": [
@@ -12963,7 +12963,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Abstract-Rope embroidery Polycotton Cushion Cover",
   "from": 1186,
   "mrp": true,
-  "note": "No Warranty, Blue, Polycotton",
+  "note": "Blue, Polycotton",
   "image": "assets/img/products/52121512sd02458.jpg",
   "source": "https://interio.com/product/abstract-rope-embroidery-polycotton-cushion-cover-52121512SD02458",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02458_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12977,7 +12977,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Aqua Frame Velvet Cushion Cover",
   "from": 1152,
   "mrp": true,
-  "note": "No Warranty, Blue, Cotton + Velvet",
+  "note": "Blue, Cotton + Velvet",
   "image": "assets/img/products/52121512sd02693.jpg",
   "source": "https://interio.com/product/aqua-frame-velvet-cushion-cover-52121512SD02693",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02693_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -12991,7 +12991,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Aqua Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Blue, Velvet",
+  "note": "Blue, Velvet",
   "image": "assets/img/products/52121512sd02732.jpg",
   "source": "https://interio.com/product/aqua-quilted-velvet-cushion-cover-52121512SD02732",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02718_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13005,7 +13005,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "B/W Stripes Printed Polyester Cushion Cover",
   "from": 722,
   "mrp": true,
-  "note": "No Warranty, Black and White, Polyester",
+  "note": "Black and White, Polyester",
   "image": "assets/img/products/52121512sd02601.jpg",
   "source": "https://interio.com/product/b-w-stripes-printed-polyester-cushion-cover-52121512SD02601",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02575_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13019,7 +13019,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Desert Tangerine Chequered Printed Cotton Cushion Cover",
   "from": 804,
   "mrp": true,
-  "note": "No Warranty, Desert Tangerine, Cotton Slub",
+  "note": "Desert Tangerine, Cotton Slub",
   "image": "assets/img/products/52121512sd02563.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02563",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02563_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13033,7 +13033,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Bubble gum striped Printed Cotton Cushion Cover",
   "from": 766,
   "mrp": true,
-  "note": "No Warranty, Bubble gum hues, Cotton Slub",
+  "note": "Bubble gum hues, Cotton Slub",
   "image": "assets/img/products/52121512sd02564.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02564",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02564_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13047,7 +13047,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Tetris Printed Cotton Cushion Cover",
   "from": 804,
   "mrp": true,
-  "note": "No Warranty, Canary Yellow, Cotton Slub",
+  "note": "Canary Yellow, Cotton Slub",
   "image": "assets/img/products/52121512sd02565.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02565",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02565_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13061,7 +13061,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Green Tetris Printed Cotton Cushion Cover",
   "from": 804,
   "mrp": true,
-  "note": "No Warranty, Pistachio sage, Cotton Slub",
+  "note": "Pistachio sage, Cotton Slub",
   "image": "assets/img/products/52121512sd02566.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02566",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02566_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13075,7 +13075,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Tetris Printed Cotton Cushion Cover",
   "from": 804,
   "mrp": true,
-  "note": "No Warranty, Indigo Rush, Cotton Slub",
+  "note": "Indigo Rush, Cotton Slub",
   "image": "assets/img/products/52121512sd02567.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02567",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02567_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13089,7 +13089,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Fluorscent Accent Printed Cotton Cushion Cover",
   "from": 766,
   "mrp": true,
-  "note": "No Warranty, Lime Popo, Cotton Slub",
+  "note": "Lime Popo, Cotton Slub",
   "image": "assets/img/products/52121512sd02568.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02568",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02568_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13103,7 +13103,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Hues Abstract Printed Cotton Cushion Cover",
   "from": 766,
   "mrp": true,
-  "note": "No Warranty, Denim dusk, Cotton Slub",
+  "note": "Denim dusk, Cotton Slub",
   "image": "assets/img/products/52121512sd02569.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02569",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02569_01_1980x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13117,7 +13117,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Mustard Abstract Printed Cotton Cushion Cover",
   "from": 766,
   "mrp": true,
-  "note": "No Warranty, Mustard mellow, Cotton Slub",
+  "note": "Mustard mellow, Cotton Slub",
   "image": "assets/img/products/52121512sd02570.jpg",
   "source": "https://interio.com/product/bauhaus-digital-print-cotton-slub-cushion-cover-52121512SD02570",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02570_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13131,7 +13131,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Bauhaus Pie-Digital Print Cotton Slub Cushion Cover",
   "from": 1021,
   "mrp": true,
-  "note": "No Warranty, Black, Cotton Slub",
+  "note": "Black, Cotton Slub",
   "image": "assets/img/products/52121512sd02421.jpg",
   "source": "https://interio.com/product/bauhaus-pie-digital-print-cotton-slub-cushion-cover-52121512SD02421",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02421_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13145,7 +13145,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Beige Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Beige, Velvet",
+  "note": "Beige, Velvet",
   "image": "assets/img/products/52121512sd02680.jpg",
   "source": "https://interio.com/product/beige-quilted-velvet-cushion-cover-52121512SD02680",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02680_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13159,7 +13159,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Black and Beige Tetris Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Black and Beige, Polyester",
+  "note": "Black and Beige, Polyester",
   "image": "assets/img/products/52121512sd02607.jpg",
   "source": "https://interio.com/product/black-and-beige-tetris-printed-polyester-cushion-cover-52121512SD02607",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02582_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13173,7 +13173,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Abstract Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Ultramarine Blue, Polyester",
+  "note": "Ultramarine Blue, Polyester",
   "image": "assets/img/products/52121512sd02609.jpg",
   "source": "https://interio.com/product/blue-abstract-printed-polyester-cushion-cover-52121512SD02609",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02583_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13187,7 +13187,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Dual Tone Contrast Piping Solid Velvet Cushion Cover",
   "from": 870,
   "mrp": true,
-  "note": "No Warranty, Blue, Velvet",
+  "note": "Blue, Velvet",
   "image": "assets/img/products/52121512sd02715.jpg",
   "source": "https://interio.com/product/blue-dual-tone-contrast-piping-solid-velvet-cushion-cover-52121512SD02715",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02697_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13201,7 +13201,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Embossed Velvet Cushion Cover",
   "from": 740,
   "mrp": false,
-  "note": "No Warranty, Blue, Velvet",
+  "note": "Blue, Velvet",
   "image": "assets/img/products/52121512sd02702.jpg",
   "source": "https://interio.com/product/blue-embossed-velvet-cushion-cover-52121512SD02702",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02702_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13215,7 +13215,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Frame Abstract Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Blue, Polyester",
+  "note": "Blue, Polyester",
   "image": "assets/img/products/52121512sd02605.jpg",
   "source": "https://interio.com/product/blue-frame-abstract-printed-polyester-cushion-cover-52121512SD02605",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02580_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13229,7 +13229,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Frame Velvet Cushion Cover",
   "from": 1152,
   "mrp": true,
-  "note": "No Warranty, Blue, Cotton + Velvet",
+  "note": "Blue, Cotton + Velvet",
   "image": "assets/img/products/52121512sd02692.jpg",
   "source": "https://interio.com/product/blue-frame-velvet-cushion-cover-52121512SD02692",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02692_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13243,7 +13243,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Blue Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Blue, Velvet",
+  "note": "Blue, Velvet",
   "image": "assets/img/products/52121512sd02683.jpg",
   "source": "https://interio.com/product/blue-quilted-velvet-cushion-cover-52121512SD02683",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02732_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13257,7 +13257,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Checkered-Digital Print Cotton Slub Cushion Cover",
   "from": 1021,
   "mrp": true,
-  "note": "No Warranty, Blue, Cotton Slub",
+  "note": "Blue, Cotton Slub",
   "image": "assets/img/products/52121512sd02433.jpg",
   "source": "https://interio.com/product/checkered-digital-print-cotton-slub-cushion-cover-52121512SD02433",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02433_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13271,7 +13271,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Checkered Print and Blanket edge embroidery Cotton Cushion Cover",
   "from": 1134,
   "mrp": true,
-  "note": "No Warranty, Blue, Cotton",
+  "note": "Blue, Cotton",
   "image": "assets/img/products/52121512sd02432.jpg",
   "source": "https://interio.com/product/checkered-print-and-blanket-edge-embroidery-cotton-cushion-cover-52121512SD02432",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02432_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13285,7 +13285,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cranberry Rose Contrast green pom pom Velvet Cushion Cover",
   "from": 977,
   "mrp": true,
-  "note": "No Warranty, Pink, Velvet",
+  "note": "Pink, Velvet",
   "image": "assets/img/products/52121512sd02710.jpg",
   "source": "https://interio.com/product/cranberry-rose-contrast-green-pom-pom-velvet-cushion-cover-52121512SD02710",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02710_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13299,7 +13299,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Dainty flowers-Embroidered Polyester and Linen Cushion Cover",
   "from": 1186,
   "mrp": true,
-  "note": "No Warranty, Beige, Polyester and Linen",
+  "note": "Beige, Polyester and Linen",
   "image": "assets/img/products/52121512sd02454.jpg",
   "source": "https://interio.com/product/dainty-flowers-embroidered-polyester-and-linen-cushion-cover-52121512SD02454",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02454_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13313,7 +13313,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Dark Purple Contrast blue pom pom Velvet Cushion Cover",
   "from": 977,
   "mrp": true,
-  "note": "No Warranty, Purple, Velvet",
+  "note": "Purple, Velvet",
   "image": "assets/img/products/52121512sd02709.jpg",
   "source": "https://interio.com/product/dark-purple-contrast-blue-pom-pom-velvet-cushion-cover-52121512SD02709",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02709_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13327,7 +13327,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Floral-Embroidered Polyester Cushion Cover",
   "from": 1392,
   "mrp": true,
-  "note": "No Warranty, Blue, Polyester",
+  "note": "Blue, Polyester",
   "image": "assets/img/products/52121512sd02403.jpg",
   "source": "https://interio.com/product/floral-embroidered-polyester-cushion-cover-52121512SD02403",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02403_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13341,7 +13341,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Geometric-Embroidered Polycotton Cushion Cover",
   "from": 1186,
   "mrp": true,
-  "note": "No Warranty, Multicolor, Polycotton",
+  "note": "Multicolor, Polycotton",
   "image": "assets/img/products/52121512sd02452.jpg",
   "source": "https://interio.com/product/geometric-embroidered-polycotton-cushion-cover-52121512SD02452",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02452_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13355,7 +13355,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Green & Blue Stripes Printed Polyester Cushion Cover",
   "from": 722,
   "mrp": true,
-  "note": "No Warranty, Green and blue, Polyester",
+  "note": "Green and blue, Polyester",
   "image": "assets/img/products/52121512sd02608.jpg",
   "source": "https://interio.com/product/green-blue-stripes-printed-polyester-cushion-cover-52121512SD02608",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02578_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13369,7 +13369,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Green Dual Tone Contrast Piping Solid Velvet Cushion Cover",
   "from": 870,
   "mrp": true,
-  "note": "No Warranty, Green, Velvet",
+  "note": "Green, Velvet",
   "image": "assets/img/products/52121512sd02716.jpg",
   "source": "https://interio.com/product/green-dual-tone-contrast-piping-solid-velvet-cushion-cover-52121512SD02716",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02715_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13383,7 +13383,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Grey Embossed Velvet Cushion Cover",
   "from": 740,
   "mrp": false,
-  "note": "No Warranty, Grey, Velvet",
+  "note": "Grey, Velvet",
   "image": "assets/img/products/52121512sd02703.jpg",
   "source": "https://interio.com/product/grey-embossed-velvet-cushion-cover-52121512SD02703",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02703_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13397,7 +13397,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Jacquared Woven Polyester Cushion Cover",
   "from": 1067,
   "mrp": true,
-  "note": "No Warranty, Multicolor, Polyester",
+  "note": "Multicolor, Polyester",
   "image": "assets/img/products/52121512sd02456.jpg",
   "source": "https://interio.com/product/jacquared-woven-polyester-cushion-cover-52121512SD02456",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02456_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13411,7 +13411,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Khaki Striped Diamonds Knitted Cotton Cushion Cover",
   "from": 1281,
   "mrp": true,
-  "note": "No Warranty, Khaki, Combed Cotton",
+  "note": "Khaki, Combed Cotton",
   "image": "assets/img/products/52121512sd02538.jpg",
   "source": "https://interio.com/product/khaki-striped-diamonds-knitted-cotton-cushion-cover-52121512SD02538",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02538_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13425,7 +13425,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Maroon Embossed Velvet Cushion Cover",
   "from": 740,
   "mrp": false,
-  "note": "No Warranty, Maroon, Velvet",
+  "note": "Maroon, Velvet",
   "image": "assets/img/products/52121512sd02704.jpg",
   "source": "https://interio.com/product/maroon-embossed-velvet-cushion-cover-52121512SD02704",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02704_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13439,7 +13439,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Multicolor Abstract Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Multicolor, Polyester",
+  "note": "Multicolor, Polyester",
   "image": "assets/img/products/52121512sd02610.jpg",
   "source": "https://interio.com/product/multicolor-abstract-printed-polyester-cushion-cover-52121512SD02610",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02584_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13453,7 +13453,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Olive Green Contrast pom pom Velvet Cushion Cover",
   "from": 977,
   "mrp": true,
-  "note": "No Warranty, Green, Velvet",
+  "note": "Green, Velvet",
   "image": "assets/img/products/52121512sd02707.jpg",
   "source": "https://interio.com/product/olive-green-contrast-pom-pom-velvet-cushion-cover-52121512SD02707",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02707_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13467,7 +13467,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Peach Frame Abstract Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Peach, Polyester",
+  "note": "Peach, Polyester",
   "image": "assets/img/products/52121512sd02606.jpg",
   "source": "https://interio.com/product/peach-frame-abstract-printed-polyester-cushion-cover-52121512SD02606",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02581_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13481,7 +13481,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink Dual Tone Contrast Piping Solid Velvet Cushion Cover",
   "from": 870,
   "mrp": true,
-  "note": "No Warranty, Pink, Velvet",
+  "note": "Pink, Velvet",
   "image": "assets/img/products/52121512sd02717.jpg",
   "source": "https://interio.com/product/pink-dual-tone-contrast-piping-solid-velvet-cushion-cover-52121512SD02717",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02716_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13495,7 +13495,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink Frame Velvet Cushion Cover",
   "from": 1152,
   "mrp": true,
-  "note": "No Warranty, Pink, Cotton + Velvet",
+  "note": "Pink, Cotton + Velvet",
   "image": "assets/img/products/52121512sd02690.jpg",
   "source": "https://interio.com/product/pink-frame-velvet-cushion-cover-52121512SD02690",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02690_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13509,7 +13509,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink Polka Dot Embroidery Cotton Cushion Cover",
   "from": 1123,
   "mrp": false,
-  "note": "No Warranty, Pink, Cotton",
+  "note": "Pink, Cotton",
   "image": "assets/img/products/52121512sd02694.jpg",
   "source": "https://interio.com/product/pink-polka-dot-embroidery-cotton-cushion-cover-52121512SD02694",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02685_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13523,7 +13523,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink pom pom Velvet Cushion Cover",
   "from": 977,
   "mrp": true,
-  "note": "No Warranty, Pink, Velvet",
+  "note": "Pink, Velvet",
   "image": "assets/img/products/52121512sd02708.jpg",
   "source": "https://interio.com/product/pink-pom-pom-velvet-cushion-cover-52121512SD02708",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02708_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13537,7 +13537,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Pink, Velvet",
+  "note": "Pink, Velvet",
   "image": "assets/img/products/52121512sd02685.jpg",
   "source": "https://interio.com/product/pink-quilted-velvet-cushion-cover-52121512SD02685",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02683_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13551,7 +13551,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Pink Stripes Embroidery Cotton Cushion Cover",
   "from": 1224,
   "mrp": true,
-  "note": "No Warranty, Pink, Cotton",
+  "note": "Pink, Cotton",
   "image": "assets/img/products/52121512sd02696.jpg",
   "source": "https://interio.com/product/pink-stripes-embroidery-cotton-cushion-cover-52121512SD02696",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02695_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13565,7 +13565,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Red Stripes Printed Polyester Cushion Cover",
   "from": 722,
   "mrp": true,
-  "note": "No Warranty, Cherry Red, Polyester",
+  "note": "Cherry Red, Polyester",
   "image": "assets/img/products/52121512sd02602.jpg",
   "source": "https://interio.com/product/red-stripes-printed-polyester-cushion-cover-52121512SD02602",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02576_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13579,7 +13579,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Rust Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Rust, Velvet",
+  "note": "Rust, Velvet",
   "image": "assets/img/products/52121512sd02682.jpg",
   "source": "https://interio.com/product/rust-quilted-velvet-cushion-cover-52121512SD02682",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02682_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13593,7 +13593,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Solid Velvet Cushion Cover",
   "from": 795,
   "mrp": true,
-  "note": "No Warranty, Rust, Velvet",
+  "note": "Rust, Velvet",
   "image": "assets/img/products/52121512sd02447.jpg",
   "source": "https://interio.com/product/solid-velvet-cushion-cover-52121512SD02447",
   "options": [
@@ -13625,7 +13625,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Stone Grey Striped Knitted Cotton Cushion Cover",
   "from": 1229,
   "mrp": true,
-  "note": "No Warranty, Stone Grey, Combed Cotton",
+  "note": "Stone Grey, Combed Cotton",
   "image": "assets/img/products/52121512sd02539.jpg",
   "source": "https://interio.com/product/stone-grey-striped-knitted-cotton-cushion-cover-52121512SD02539",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02539_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13639,7 +13639,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tribal-Embroidered Cotton Cushion Cover",
   "from": 1186,
   "mrp": true,
-  "note": "No Warranty, White, Cotton",
+  "note": "White, Cotton",
   "image": "assets/img/products/52121512sd02416.jpg",
   "source": "https://interio.com/product/tribal-embroidered-cotton-cushion-cover-52121512SD02416",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02416_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13653,7 +13653,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Dual Tone Contrast Piping Solid Velvet Cushion Cover",
   "from": 870,
   "mrp": true,
-  "note": "No Warranty, Yellow, Velvet",
+  "note": "Yellow, Velvet",
   "image": "assets/img/products/52121512sd02718.jpg",
   "source": "https://interio.com/product/yellow-dual-tone-contrast-piping-solid-velvet-cushion-cover-52121512SD02718",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02717_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13667,7 +13667,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Frame Velvet Cushion Cover",
   "from": 1152,
   "mrp": true,
-  "note": "No Warranty, Yellow, Cotton + Velvet",
+  "note": "Yellow, Cotton + Velvet",
   "image": "assets/img/products/52121512sd02691.jpg",
   "source": "https://interio.com/product/yellow-frame-velvet-cushion-cover-52121512SD02691",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02691_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13681,7 +13681,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Grey Abstract Printed Polyester Cushion Cover",
   "from": 682,
   "mrp": true,
-  "note": "No Warranty, Mustard Grey, Polyester",
+  "note": "Mustard Grey, Polyester",
   "image": "assets/img/products/52121512sd02604.jpg",
   "source": "https://interio.com/product/yellow-grey-abstract-printed-polyester-cushion-cover-52121512SD02604",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02579_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13695,7 +13695,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Polka Dot Embroidery Cotton Cushion Cover",
   "from": 1123,
   "mrp": false,
-  "note": "No Warranty, Yellow, Cotton",
+  "note": "Yellow, Cotton",
   "image": "assets/img/products/52121512sd02695.jpg",
   "source": "https://interio.com/product/yellow-polka-dot-embroidery-cotton-cushion-cover-52121512SD02695",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02694_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13709,7 +13709,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Quilted Velvet Cushion Cover",
   "from": 1050,
   "mrp": true,
-  "note": "No Warranty, Yellow, Velvet",
+  "note": "Yellow, Velvet",
   "image": "assets/img/products/52121512sd02681.jpg",
   "source": "https://interio.com/product/yellow-quilted-velvet-cushion-cover-52121512SD02681",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02681_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13723,7 +13723,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow stripes Embroidery Cotton Cushion Cover",
   "from": 1224,
   "mrp": true,
-  "note": "No Warranty, Yellow, Cotton",
+  "note": "Yellow, Cotton",
   "image": "assets/img/products/52121512sd02697.jpg",
   "source": "https://interio.com/product/yellow-stripes-embroidery-cotton-cushion-cover-52121512SD02697",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02696_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13737,7 +13737,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Yellow Stripes Printed Polyester Cushion Cover",
   "from": 722,
   "mrp": true,
-  "note": "No Warranty, Canary Yellow, Polyester",
+  "note": "Canary Yellow, Polyester",
   "image": "assets/img/products/52121512sd02603.jpg",
   "source": "https://interio.com/product/yellow-stripes-printed-polyester-cushion-cover-52121512SD02603",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/2/52121512sd02577_01_1920x1080_1.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13751,7 +13751,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Milee Engineered Wood Convertible Coffee Table with Lift-Up Dining Top",
   "from": 36563,
   "mrp": true,
-  "note": "No Warranty, Gordion, Prelaminated Particle Board",
+  "note": "Gordion, Prelaminated Particle Board",
   "image": "assets/img/products/56121403sd00312.jpg",
   "source": "https://interio.com/product/milee-engineered-wood-convertible-coffee-table-with-lift-up-dining-top-56121403SD00312",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56121403sd00312_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13765,7 +13765,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Adore L-shaped Fabric LHS Sofa",
   "from": 79286,
   "mrp": true,
-  "note": "No Warranty, Brown, Pinewood",
+  "note": "Brown, Pinewood",
   "image": "assets/img/products/56101502sd04750.jpg",
   "source": "https://interio.com/product/adore-l-shaped-fabric-lhs-sofa-56101502SD04750",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04750_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13779,7 +13779,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Adore L-shaped Fabric RHS Sofa",
   "from": 79286,
   "mrp": true,
-  "note": "No Warranty, Brown, Pinewood",
+  "note": "Brown, Pinewood",
   "image": "assets/img/products/56101502sd04751.jpg",
   "source": "https://interio.com/product/adore-l-shaped-fabric-rhs-sofa-56101502SD04751",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04751_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13834,7 +13834,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Chubby L-shaped Fab-Leather(Micro Fiber) LHS Sofa",
   "from": 110547,
   "mrp": true,
-  "note": "No Warranty, Tan, Pinewood",
+  "note": "Tan, Pinewood",
   "image": "assets/img/products/56101502sd04803.jpg",
   "source": "https://interio.com/product/chubby-l-shaped-fab-leather-micro-fiber-lhs-sofa-56101502SD04803",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04803_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13848,7 +13848,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Chubby L-shaped Fab-Leather(Micro Fiber) RHS Sofa",
   "from": 110547,
   "mrp": true,
-  "note": "No Warranty, Tan, Pinewood",
+  "note": "Tan, Pinewood",
   "image": "assets/img/products/56101502sd04804.jpg",
   "source": "https://interio.com/product/chubby-l-shaped-fab-leather-micro-fiber-rhs-sofa-56101502SD04804",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04804_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -13862,7 +13862,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Chubby L-shaped Fabric LHS Sofa",
   "from": 130288,
   "mrp": true,
-  "note": "No Warranty, Grey, Pinewood",
+  "note": "Grey, Pinewood",
   "image": "assets/img/products/56101502sd04793.jpg",
   "source": "https://interio.com/product/chubby-l-shaped-fabric-lhs-sofa-56101502SD04793",
   "options": [
@@ -13889,7 +13889,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Chubby L-shaped Fabric RHS Sofa",
   "from": 130288,
   "mrp": true,
-  "note": "No Warranty, Grey, Pinewood",
+  "note": "Grey, Pinewood",
   "image": "assets/img/products/56101502sd04794.jpg",
   "source": "https://interio.com/product/chubby-l-shaped-fabric-rhs-sofa-56101502SD04794",
   "options": [
@@ -14536,7 +14536,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ebb Motorised 1-Seater Fabric Lift-Up Recliner",
   "from": 64609,
   "mrp": true,
-  "note": "No Warranty, Black, Plywood+ Pinewood",
+  "note": "Black, Plywood+ Pinewood",
   "image": "assets/img/products/56101502sd04428.jpg",
   "source": "https://interio.com/product/ebb-motorised-1-seater-fabric-lift-up-recliner-56101502SD04428",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04428_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14550,7 +14550,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Elbe Motorised 1-Seater Fabric Recliner Sofa",
   "from": 35830,
   "mrp": true,
-  "note": "No Warranty, Black",
+  "note": "Black",
   "image": "assets/img/products/56101502sd04424.jpg",
   "source": "https://interio.com/product/elbe-motorised-1-seater-fabric-recliner-sofa-56101502SD04424",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04424_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14564,7 +14564,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Indus Leather Manual Recliner Sofa",
   "from": 55299,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy",
+  "note": "1-Year Warranty, Burgundy",
   "image": "assets/img/products/56101502sd04292.jpg",
   "source": "https://interio.com/product/indus-1-seater-leather-manual-recliner-sofa-56101502SD04292",
   "options": [
@@ -14602,7 +14602,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Lewes Manual 1-Seater Fabric Rocker Recliner",
   "from": 55400,
   "mrp": true,
-  "note": "No Warranty, Black, Plywood+ Pinewood",
+  "note": "Black, Plywood+ Pinewood",
   "image": "assets/img/products/56101502sd04309.jpg",
   "source": "https://interio.com/product/lewes-manual-1-seater-fabric-rocker-recliner-56101502SD04309",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04309_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14616,7 +14616,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Luster Leather L-Shape Motorised Recliner Sofa",
   "from": 235700,
   "mrp": true,
-  "note": "No Warranty, Granite",
+  "note": "Granite",
   "image": "assets/img/products/56101502sd04453.jpg",
   "source": "https://interio.com/product/luster-leather-l-shape-motorised-recliner-sofa-56101502SD04453",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04453_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14630,7 +14630,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Missouri L-Shape Leather Motorised Recliner Sofa",
   "from": 246275,
   "mrp": true,
-  "note": "No Warranty, Olive Green",
+  "note": "Olive Green",
   "image": "assets/img/products/56101502sd04296.jpg",
   "source": "https://interio.com/product/missouri-l-shape-leather-motorised-recliner-sofa-56101502SD04296",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04296_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14644,7 +14644,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Nurest Manual 1-Seater Fabric Rocking and Revolving Recliner",
   "from": 39877,
   "mrp": true,
-  "note": "No Warranty, Ash Grey, Plywood+ Pinewood",
+  "note": "Ash Grey, Plywood+ Pinewood",
   "image": "assets/img/products/56101502sd04441.jpg",
   "source": "https://interio.com/product/nurest-manual-1-seater-fabric-rocking-and-revolving-recliner-56101502SD04441",
   "options": [
@@ -14714,7 +14714,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Ohio Manual 1-Seater Pigmented and Synthetic Leather Rocker Recliner",
   "from": 94970,
   "mrp": true,
-  "note": "No Warranty, Tan Brown, Plywood+ Pinewood",
+  "note": "Tan Brown, Plywood+ Pinewood",
   "image": "assets/img/products/56101502sd04310.jpg",
   "source": "https://interio.com/product/ohio-manual-1-seater-pigmented-and-synthetic-leather-rocker-recliner-56101502SD04310",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04310_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14836,7 +14836,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Swing Motorised 1 Seater Fabric Recliner",
   "from": 94683,
   "mrp": true,
-  "note": "No Warranty, Blue, Plywood+ Pinewood",
+  "note": "Blue, Plywood+ Pinewood",
   "image": "assets/img/products/56101502sd04429.jpg",
   "source": "https://interio.com/product/swing-motorised-1-seater-fabric-recliner-56101502sd04429",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04429_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14850,7 +14850,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tranquil Motorized Touch-Operated Fabric Recliner Sofa with USB Charging",
   "from": 264766,
   "mrp": true,
-  "note": "No Warranty, Brown",
+  "note": "Brown",
   "image": "assets/img/products/56101502sd04454.jpg",
   "source": "https://interio.com/product/tranquil-motorized-touch-operated-fabric-recliner-sofa-with-usb-charging-56101502SD04454",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04454_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14948,7 +14948,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Volga 1 Seater Leather Motorised Rocker Recliner Sofa with Swivel and USB Port",
   "from": 97452,
   "mrp": true,
-  "note": "No Warranty, Cappuccino",
+  "note": "Cappuccino",
   "image": "assets/img/products/56101502sd04224.jpg",
   "source": "https://interio.com/product/volga-1-seater-leather-motorised-rocker-recliner-sofa-with-swivel-and-usb-port-56101502SD04224",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04224_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -14962,7 +14962,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "202M Advance 18-Pairs Engineered Wood Shoe Cabinet",
   "from": 13933,
   "mrp": true,
-  "note": "No Warranty, Cola Rain, Engineered Wood",
+  "note": "Cola Rain, Engineered Wood",
   "image": "assets/img/products/56101531sd00051.jpg",
   "source": "https://interio.com/product/202m-advance-30-pairs-engineered-wood-shoe-cabinet-56101531SD00051",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101531sd00051_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16099,7 +16099,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon 3-Seater Leatherette Sofa Set for Living Room (Sofa and Ewa Coffee Table)",
   "from": 68222,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/tycoon3sewa.jpg",
   "source": "https://interio.com/product/tycoon-3-seater-leatherette-sofa-set-for-living-room-sofa-and-ewa-coffee-table-TYCOON3SEWA",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04777_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16113,7 +16113,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 5-Seater Synthetic Leather Sofa Set (3+1+1)",
   "from": 127470,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/tycoonult5s311.jpg",
   "source": "https://interio.com/product/tycoon-ultra-5-seater-synthetic-leather-sofa-set-3-1-1-TYCOONULT5S311",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/t/y/tycoonult5s311_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16127,7 +16127,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 5-Seater Synthetic Leather Sofa Set (3+2)",
   "from": 104159,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/tycoonult5s32.jpg",
   "source": "https://interio.com/product/tycoon-ultra-5-seater-synthetic-leather-sofa-set-3-2-TYCOONULT5S32",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/t/y/tycoonult5s32_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16141,7 +16141,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 6-Seater Synthetic Leather Sofa Set (3+2+1)",
   "from": 139218,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/tycoonult6s321.jpg",
   "source": "https://interio.com/product/tycoon-ultra-6-seater-synthetic-leather-sofa-set-3-2-1-TYCOONULT6S321",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/t/y/tycoonult6s321_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16316,7 +16316,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cubicon 3-Seater Fabric Sofa Cum Bed",
   "from": 91523,
   "mrp": true,
-  "note": "No Warranty, Purple",
+  "note": "Purple",
   "image": "assets/img/products/56101502sd01691.jpg",
   "source": "https://interio.com/product/cubicon-3-seater-fabric-sofa-cum-bed-56101502sd01691",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd01691_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16653,7 +16653,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Camber Advance 1 Seater Sofa with Adjustable Headrest",
   "from": 101610,
   "mrp": true,
-  "note": "No Warranty, Tan, Pinewood",
+  "note": "Tan, Pinewood",
   "image": "assets/img/products/56101502sd01948.jpg",
   "source": "https://interio.com/product/camber-advance-1-seater-sofa-with-adjustable-headrest-56101502SD01948",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd01948_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -16823,7 +16823,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Chubby 1-Seater Fab-Leather(Micro Fiber) Sofa",
   "from": 41850,
   "mrp": true,
-  "note": "No Warranty, Tan, Pinewood",
+  "note": "Tan, Pinewood",
   "image": "assets/img/products/56101502sd04800.jpg",
   "source": "https://interio.com/product/chubby-1-seater-fab-leather-micro-fiber-sofa-56101502SD04800",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04800_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -17011,12 +17011,12 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "options": [
    {
     "id": "56101502sd04769",
-    "name": "Emprorer 1-Seater Leatherette Sofa",
+    "name": "Emperor 1-Seater Leatherette Sofa",
     "price": 30233
    },
    {
     "id": "56101502sd04787",
-    "name": "Emprorer 1-Seater Synthetic Leather Sofa",
+    "name": "Emperor 1-Seater Synthetic Leather Sofa",
     "price": 30233
    },
    {
@@ -17026,17 +17026,17 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
    },
    {
     "id": "56101502sd04781",
-    "name": "Emprorer 2-Seater Synthetic Leather Sofa",
+    "name": "Emperor 2-Seater Synthetic Leather Sofa",
     "price": 41435
    },
    {
     "id": "56101502sd04771",
-    "name": "Emprorer 3-Seater Leatherette Sofa",
+    "name": "Emperor 3-Seater Leatherette Sofa",
     "price": 51192
    },
    {
     "id": "56101502sd04782",
-    "name": "Emprorer 3-Seater Synthetic Leather Sofa",
+    "name": "Emperor 3-Seater Synthetic Leather Sofa",
     "price": 51192
    }
   ],
@@ -17086,7 +17086,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Epic Fabric Sofa",
   "from": 22592,
   "mrp": true,
-  "note": "1-Year Warranty, Solid Wood, Beige and Burgandy",
+  "note": "1-Year Warranty, Solid Wood, Beige and Burgundy",
   "image": "assets/img/products/56101502sd04893.jpg",
   "source": "https://interio.com/product/epic-1-seater-fabric-sofa-56101502SD04893",
   "options": [
@@ -17568,7 +17568,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
    },
    {
     "id": "56101502sd04770",
-    "name": "Emprorer 2-Seater Leatherette Sofa",
+    "name": "Emperor 2-Seater Leatherette Sofa",
     "price": 41435
    }
   ],
@@ -18099,7 +18099,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Quad 1 Seater Sofa",
   "from": 17831,
   "mrp": true,
-  "note": "No Warranty, Nimbus Grey, Pinewood",
+  "note": "Nimbus Grey, Pinewood",
   "image": "assets/img/products/56101502sd01903.jpg",
   "source": "https://interio.com/product/quad-1-seater-sofa-56101502SD01903",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd01903_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18260,7 +18260,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Suez 3-Seater Leatherette Sofa with Arms",
   "from": 28178,
   "mrp": true,
-  "note": "No Warranty, Tobac",
+  "note": "Tobac",
   "image": "assets/img/products/56101502sd02243.jpg",
   "source": "https://interio.com/product/suez-3-seater-leatherette-sofa-with-arms-56101502sd02243",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd02243_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18340,7 +18340,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 1 Seater Synthetic Leather Sofa",
   "from": 35059,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/56101502sd05208.jpg",
   "source": "https://interio.com/product/tycoon-ultra-1-seater-synthetic-leather-sofa-56101502SD05208",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd05208_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18354,7 +18354,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 2 Seater Synthetic Leather Sofa",
   "from": 46807,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/56101502sd05209.jpg",
   "source": "https://interio.com/product/tycoon-ultra-2-seater-synthetic-leather-sofa-56101502SD05209",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd05209_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18368,7 +18368,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Tycoon Ultra 3 Seater Synthetic Leather Sofa",
   "from": 57352,
   "mrp": true,
-  "note": "1-Year Warranty, Burgandy, Pinewood",
+  "note": "1-Year Warranty, Burgundy, Pinewood",
   "image": "assets/img/products/56101502sd05210.jpg",
   "source": "https://interio.com/product/tycoon-ultra-3-seater-synthetic-leather-sofa-56101502SD05210",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd05210_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18473,7 +18473,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Zenara 1-Seater Fabric Sofa",
   "from": 63328,
   "mrp": true,
-  "note": "No Warranty, Truffle, Acacia Wood",
+  "note": "Truffle, Acacia Wood",
   "image": "assets/img/products/56101502sd04874.jpg",
   "source": "https://interio.com/product/zenara-1-seater-fabric-sofa-56101502SD04874",
   "options": [
@@ -18500,7 +18500,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Zenara 1-Seater Synthetic Leather Sofa",
   "from": 78962,
   "mrp": true,
-  "note": "No Warranty, Soft Brown, Beechwood",
+  "note": "Soft Brown, Beechwood",
   "image": "assets/img/products/56101502sd04872.jpg",
   "source": "https://interio.com/product/zenara-1-seater-synthetic-leather-sofa-56101502SD04872",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04872_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18514,7 +18514,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Zenara 3-Seater Fabric Sofa",
   "from": 140869,
   "mrp": true,
-  "note": "No Warranty, Truffle, Acacia Wood",
+  "note": "Truffle, Acacia Wood",
   "image": "assets/img/products/56101502sd04875.jpg",
   "source": "https://interio.com/product/zenara-3-seater-fabric-sofa-56101502SD04875",
   "options": [
@@ -18541,7 +18541,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Zenara 3-Seater Synthetic Leather Sofa",
   "from": 173717,
   "mrp": true,
-  "note": "No Warranty, Soft Brown, Beechwood",
+  "note": "Soft Brown, Beechwood",
   "image": "assets/img/products/56101502sd04873.jpg",
   "source": "https://interio.com/product/zenara-3-seater-synthetic-leather-sofa-56101502SD04873",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101502sd04873_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18796,7 +18796,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Flicker V2 Solidwood TV Unit",
   "from": 86689,
   "mrp": true,
-  "note": "No Warranty, Walnut, Solid Wood",
+  "note": "Walnut, Solid Wood",
   "image": "assets/img/products/56101505sd00206.jpg",
   "source": "https://interio.com/product/flicker-v2-solidwood-tv-unit-56101505SD00206",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00206_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -18852,7 +18852,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Senate Engineered Wood TV Unit",
   "from": 36235,
   "mrp": true,
-  "note": "No Warranty, Brown & Cream, Prelaminated Particle Board",
+  "note": "Brown & Cream, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00196.jpg",
   "source": "https://interio.com/product/senate-engineered-wood-media-unit-56101505sd00196",
   "options": [
@@ -19043,7 +19043,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Camo High Back Fabric Ergonomic Gaming Chair (Black Mint)",
   "from": 20072,
   "mrp": true,
-  "note": "No Warranty, Mint Green, Nylon",
+  "note": "Mint Green, Nylon",
   "image": "assets/img/products/56101522sd05531.jpg",
   "source": "https://interio.com/product/camo-high-back-fabric-ergonomic-gaming-chair-black-mint-56101522SD05531",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05531_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -19057,7 +19057,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Camo High Back Fabric Ergonomic Gaming Chair (Black Tan)",
   "from": 20072,
   "mrp": true,
-  "note": "No Warranty, Tan, Nylon",
+  "note": "Tan, Nylon",
   "image": "assets/img/products/56101522sd05532.jpg",
   "source": "https://interio.com/product/camo-high-back-fabric-ergonomic-gaming-chair-black-tan-56101522SD05532",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05532_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -19099,7 +19099,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Venox High Back Synthetic Leather Ergonomic Gaming Chair (Black)",
   "from": 47219,
   "mrp": true,
-  "note": "No Warranty, Black, Mild Steel",
+  "note": "Black, Mild Steel",
   "image": "assets/img/products/56101522sd05795.jpg",
   "source": "https://interio.com/product/venox-high-back-synthetic-leather-ergonomic-gaming-chair-black-56101522SD05795",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05795_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -19113,7 +19113,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Venox High Back Synthetic Leather Ergonomic Gaming Chair (Red)",
   "from": 47219,
   "mrp": true,
-  "note": "No Warranty, Red, Mild Steel",
+  "note": "Red, Mild Steel",
   "image": "assets/img/products/56101522sd05794.jpg",
   "source": "https://interio.com/product/venox-high-back-synthetic-leather-ergonomic-gaming-chair-red-56101522SD05794",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05794_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -19127,7 +19127,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Venox High Back Synthetic Leather Ergonomic Gaming Chair (White)",
   "from": 47219,
   "mrp": true,
-  "note": "No Warranty, White, Mild Steel",
+  "note": "White, Mild Steel",
   "image": "assets/img/products/56101522sd05796.jpg",
   "source": "https://interio.com/product/venox-high-back-synthetic-leather-ergonomic-gaming-chair-white-56101522SD05796",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101522sd05796_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -19741,6 +19741,43 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/cache/7800bb778a954cb4c97ef3c76a1a4610/5/6/56101522sd04551_01_1920x1080_6.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
+  "id": "56101522sd03982",
+  "sku": "56101522SD03982",
+  "name": "Learn Fabric Adjustable Height Revolving Study Chair",
+  "room": "office",
+  "type": "Office Chairs",
+  "family": "Learn Fabric Adjustable Height Revolving Study Chair",
+  "from": 6900,
+  "mrp": true,
+  "note": "1-Year Warranty",
+  "image": "assets/img/products/56101522sd03982.jpg",
+  "source": "https://interio.com/product/learn-fabric-adjustble-height-revolving-study-chair-black-56101522sd03982",
+  "options": [
+   {
+    "id": "56101522sd03982",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Black",
+    "price": 6900
+   },
+   {
+    "id": "56101522sd03983",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Milan Red",
+    "price": 6900
+   },
+   {
+    "id": "56101522sd03984",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Royal Blue",
+    "price": 6900
+   },
+   {
+    "id": "learn-fabric-adjustble-height-revolving-study-chair-gint345",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair",
+    "price": 6900
+   }
+  ],
+  "variants": 4,
+  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101522sd03982_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+ },
+ {
   "id": "learnblk004",
   "sku": "LEARNBLK004",
   "name": "Learn Fabric Adjustable Height Revolving Study Chair Sets",
@@ -19755,17 +19792,17 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "options": [
    {
     "id": "learnblk004",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Black Set Of 4",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Black Set Of 4",
     "price": 27600
    },
    {
     "id": "learnblu004",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Royal Blue Set Of 4",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Royal Blue Set Of 4",
     "price": 27600
    },
    {
     "id": "learnred004",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Milan Red Set Of 4",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Milan Red Set Of 4",
     "price": 27600
    },
    {
@@ -19775,60 +19812,23 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
    },
    {
     "id": "learnblk005",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Black Set Of 5",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Black Set Of 5",
     "price": 34500
    },
    {
     "id": "learnblu005",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Royal Blue Set Of 5",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Royal Blue Set Of 5",
     "price": 34500
    },
    {
     "id": "learnred005",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Set Milan Red Set Of 5",
+    "name": "Learn Fabric Adjustable Height Revolving Study Chair Set Milan Red Set Of 5",
     "price": 34500
    }
   ],
   "variants": 7,
   "fromPrice": true,
   "remoteImage": "https://interio.com/media/catalog/product/l/e/learnblk004_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
-  "id": "56101522sd03982",
-  "sku": "56101522SD03982",
-  "name": "Learn Fabric Adjustble Height Revolving Study Chair",
-  "room": "office",
-  "type": "Office Chairs",
-  "family": "Learn Fabric Adjustble Height Revolving Study Chair",
-  "from": 6900,
-  "mrp": true,
-  "note": "1-Year Warranty",
-  "image": "assets/img/products/56101522sd03982.jpg",
-  "source": "https://interio.com/product/learn-fabric-adjustble-height-revolving-study-chair-black-56101522sd03982",
-  "options": [
-   {
-    "id": "56101522sd03982",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Black",
-    "price": 6900
-   },
-   {
-    "id": "56101522sd03983",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Milan Red",
-    "price": 6900
-   },
-   {
-    "id": "56101522sd03984",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair Royal Blue",
-    "price": 6900
-   },
-   {
-    "id": "learn-fabric-adjustble-height-revolving-study-chair-gint345",
-    "name": "Learn Fabric Adjustble Height Revolving Study Chair",
-    "price": 6900
-   }
-  ],
-  "variants": 4,
-  "remoteImage": "https://interio.com/media/catalog/product/5/6/56101522sd03982_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56101522sd03768",
@@ -20139,10 +20139,10 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
  {
   "id": "56101522sd04092",
   "sku": "56101522SD04092",
-  "name": "Shine 360 Adjustble Height Revolving Chair",
+  "name": "Shine 360 Adjustable Height Revolving Chair",
   "room": "office",
   "type": "Office Chairs",
-  "family": "Shine 360 Adjustble Height Revolving Chair",
+  "family": "Shine 360 Adjustable Height Revolving Chair",
   "from": 9189,
   "mrp": true,
   "note": "1-Year Warranty, Sizemark 6",
@@ -20151,22 +20151,22 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "options": [
    {
     "id": "56101522sd04092",
-    "name": "Shine 360 Adjustble Height Revolving Chair Azure Blue",
+    "name": "Shine 360 Adjustable Height Revolving Chair Azure Blue",
     "price": 9189
    },
    {
     "id": "56101522sd04091",
-    "name": "Shine 360 Adjustble Height Revolving Chair Dark Grey",
+    "name": "Shine 360 Adjustable Height Revolving Chair Dark Grey",
     "price": 9189
    },
    {
     "id": "56101522sd04093",
-    "name": "Shine 360 Adjustble Height Revolving Chair Indian Red Chilli",
+    "name": "Shine 360 Adjustable Height Revolving Chair Indian Red Chilli",
     "price": 9189
    },
    {
     "id": "shine-360-adjustble-height-revolving-chair-gint936",
-    "name": "Shine 360 Adjustble Height Revolving Chair",
+    "name": "Shine 360 Adjustable Height Revolving Chair",
     "price": 9189
    }
   ],
@@ -21433,7 +21433,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Adria Particle Board Study Table",
   "from": 9954,
   "mrp": true,
-  "note": "No Warranty, Imperial Oak, Particle Board",
+  "note": "Imperial Oak, Particle Board",
   "image": "assets/img/products/56101597sd00060.jpg",
   "source": "https://interio.com/product/adria-particle-board-study-table-56101597SD00060",
   "options": [
@@ -21782,7 +21782,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Waltz Bar Cabinet",
   "from": 48765,
   "mrp": true,
-  "note": "No Warranty, Natural Brown, Sheesham Wood",
+  "note": "Natural Brown, Sheesham Wood",
   "image": "assets/img/products/56101501sd00073.jpg",
   "source": "https://interio.com/product/waltz-bar-cabinet-56101501SD00073",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101501sd00073_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -21894,7 +21894,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Sideboard Cabinet",
   "from": 40643,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00259.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-sideboard-cabinet-56101505SD00259",
   "options": [
@@ -22313,7 +22313,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Tall Display Unit Left",
   "from": 58051,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00255.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-tall-display-unit-left-56101505SD00255",
   "options": [
@@ -22361,7 +22361,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Tall Display Unit Right",
   "from": 58051,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00257.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-tall-display-unit-right-56101505SD00257",
   "options": [
@@ -22437,7 +22437,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Europa Engineered Wood Display Unit",
   "from": 36192,
   "mrp": true,
-  "note": "No Warranty, Cinnamon, Prelaminated Particle Board",
+  "note": "Cinnamon, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00177.jpg",
   "source": "https://interio.com/product/europa-engineered-wood-display-unit-56101505SD00177",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00177_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -22535,7 +22535,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Senate Engineered Wood Display Unit",
   "from": 62717,
   "mrp": true,
-  "note": "No Warranty, Brown & Cream, Prelaminated Particle Board",
+  "note": "Brown & Cream, Prelaminated Particle Board",
   "image": "assets/img/products/56101505sd00195.jpg",
   "source": "https://interio.com/product/senate-engineered-wood-display-unit-56101505SD00195",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00195_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -22917,7 +22917,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Tall Sideboard Cabinet",
   "from": 56617,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00261.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-tall-sideboard-cabinet-56101505SD00261",
   "options": [
@@ -29262,7 +29262,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Storage Unit",
   "from": 26320,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00253.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-storage-unit-56101505SD00253",
   "options": [
@@ -29310,7 +29310,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Large Media Unit",
   "from": 33677,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00251.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-large-media-unit-56101505SD00251",
   "options": [
@@ -29337,7 +29337,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Cinq Engineered Wood Small Media Unit",
   "from": 26498,
   "mrp": true,
-  "note": "No Warranty, Pebble Grey, Particle Board",
+  "note": "Pebble Grey, Particle Board",
   "image": "assets/img/products/56101505sd00249.jpg",
   "source": "https://interio.com/product/cinq-engineered-wood-small-media-unit-56101505SD00249",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101505sd00249_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
@@ -29687,7 +29687,7 @@ window.HDE_CATALOG = { updated: "2026-12-02", rooms: {"bedroom": {"image": "asse
   "family": "Stack 2 Door Engineered Wooden Wardrobe/Almirah (Brown)",
   "from": 41543,
   "mrp": true,
-  "note": "No Warranty, Brown, Particle Board",
+  "note": "Brown, Particle Board",
   "image": "assets/img/products/56101509sd00639.jpg",
   "source": "https://interio.com/product/stack-2-door-engineered-wooden-wardrobe-brown-56101509sd00639",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/5/6/56101509sd00639_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"

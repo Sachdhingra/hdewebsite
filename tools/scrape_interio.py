@@ -417,6 +417,18 @@ def parse_details(page_html, width=900, cfg=None, sku=""):
     }
 
 
+# Misspellings in Interio's own product names and colours, corrected wherever the site shows them.
+SPELLING = {r"\bEmprorer\b": "Emperor", r"\bBurgandy\b": "Burgundy", r"\bAdjustble\b": "Adjustable"}
+
+
+def tidy(text):
+    """Product names and notes as the site shows them: Interio's misspellings fixed, and no
+    'No Warranty' in the short note (the full specification still lists the warranty)."""
+    for pat, good in SPELLING.items():
+        text = re.sub(pat, good, text or "")
+    return re.sub(r"^No Warranty(?:, |$)|, No Warranty\b", "", text)
+
+
 def spec_note(specs):
     """'1-Year Warranty, Wenge, Engineered Wood' from the specification rows."""
     d = dict(specs)
@@ -580,6 +592,10 @@ def finalise(items):
         else:
             card["name"] = card.get("slugName") or card["name"]
         card.pop("slugName", None)
+        for key in ("name", "family", "note"):
+            card[key] = tidy(card.get(key, ""))
+        for o in card.get("options", []):
+            o["name"] = tidy(o["name"])
         out.append(card)
     return out
 
@@ -594,9 +610,9 @@ def write_details(items, folder):
             continue
         name = it["id"] + ".json"
         keep.add(name)
-        d = dict(it["details"], id=it["id"], sku=it["sku"], name=it.get("slugName") or it["name"],
+        d = dict(it["details"], id=it["id"], sku=it["sku"], name=tidy(it.get("slugName") or it["name"]),
                  price=it["from"], mrp=it["mrp"], image=it["image"], room=it["room"], type=it.get("type", ""),
-                 family=it.get("family") or it["name"], note=it.get("note", ""), source=it.get("source", ""))
+                 family=tidy(it.get("family") or it["name"]), note=tidy(it.get("note", "")), source=it.get("source", ""))
         with open(os.path.join(folder, name), "w", encoding="utf-8") as f:
             json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
     for old in os.listdir(folder):
