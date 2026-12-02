@@ -30,7 +30,7 @@ FAQ_WHERE = ("Where can I see them in Dehradun?", VISIT)
 PAGES = [
     {
         "slug": "sofas-in-dehradun", "room": "living", "interest": "Living Room",
-        "types": ["Sofas", "Sofa", "Sofa Sets", "L shaped sofas", "Sofa cum Beds", "Sofa Cum Bed"],
+        "types": ["Sofas", "Sofa Sets", "L shaped sofas", "Sofa cum Beds"],
         "title": "Sofa Shop in Dehradun | Godrej Interio Sofas, Sofa cum Beds",
         "desc": "Godrej Interio sofas in Dehradun: 3-seater, L-shape, sofa sets and sofa cum beds. Try them at our Patel Nagar showroom. Ask for today's best price.",
         "h1": "Sofas in Dehradun",
@@ -84,7 +84,7 @@ PAGES = [
     },
     {
         "slug": "centre-table-in-dehradun", "room": "living", "interest": "Living Room",
-        "types": ["Coffee Tables", "Coffee Table", "Corner Tables"],
+        "types": ["Coffee Tables", "Corner Tables"],
         "title": "Centre Table in Dehradun | Godrej Interio Coffee Tables",
         "desc": "Godrej Interio centre, coffee and corner tables in Dehradun in wood, glass and marble. See them at our Patel Nagar showroom. Ask for today's best price.",
         "h1": "Centre tables in Dehradun",
@@ -102,7 +102,7 @@ PAGES = [
     },
     {
         "slug": "beds-in-dehradun", "room": "bedroom", "interest": "Bedroom",
-        "types": ["Wooden Beds", "Metal Beds"],
+        "types": ["Wooden Beds", "Metal Beds", "Beds"],
         "title": "Beds in Dehradun | Godrej Interio Storage, King, Queen Beds",
         "desc": "Godrej Interio king, queen and single beds in Dehradun, with hydraulic and box storage. See them at our Patel Nagar showroom. Ask for today's best price.",
         "h1": "Beds in Dehradun",
@@ -174,7 +174,7 @@ PAGES = [
     },
     {
         "slug": "dining-tables-in-dehradun", "room": "dining", "interest": "Dining",
-        "types": ["Dining Tables", "Dining Sets", "Dining Set"],
+        "types": ["Dining Tables", "Dining Sets"],
         "title": "Dining Tables in Dehradun | Godrej Interio Dining Sets",
         "desc": "Godrej Interio 4, 6 and 8-seater dining tables and sets in wood and glass. See them at our Patel Nagar showroom in Dehradun. Ask for today's best price.",
         "h1": "Dining tables in Dehradun",
@@ -235,7 +235,7 @@ PAGES = [
 # and dates; HDE quotes its own seasonal price when the enquiry comes in.
 PAGES.append({
     "slug": "wedding-furniture-dehradun", "room": None, "interest": "Wedding season home setup",
-    "types": ["Wooden Beds", "Mattress", "Dressers", "Bedside Tables", "Sofas", "Sofa Sets", "L shaped sofas", "Recliners",
+    "types": ["Wooden Beds", "Beds", "Mattress", "Dressers", "Bedside Tables", "Sofas", "Sofa Sets", "L shaped sofas", "Recliners",
               "Dining Sets", "Dining Tables", "Coffee Tables", "TV Units", "Digital Lockers", "Biometric Lockers", "Manual Lockers"],
     "bands": [("Under ₹15,000", 0, 15000), ("₹15,000 to ₹40,000", 15000, 40000), ("₹40,000 and above", 40000, 10**9)],
     "title": "Wedding Furniture in Dehradun | Beds, Sofas, Dining, Lockers",
