@@ -496,6 +496,12 @@ def option_colour(item):
     return ""
 
 
+def has_photo(item):
+    """True when the product has a real photo, not empty and not Interio's "no image" placeholder."""
+    src = item.get("image") or ""
+    return bool(src) and "placeholder" not in src
+
+
 def finalise(items):
     """Drop unpriced items and fold sizes/colours/finishes of one design (same short name) into one card.
 
@@ -508,7 +514,10 @@ def finalise(items):
             groups.setdefault(it["family"].lower(), []).append(it)
     out = []
     for members in groups.values():
-        members.sort(key=lambda x: x["from"])
+        # On a price tie, lead with an option that has its own photo. Interio's grouped "-GINTnnn"
+        # pages carry no photo and often share the cheapest option's price; when one of them led
+        # the card, the site showed it with no thumbnail.
+        members.sort(key=lambda x: (x["from"], not has_photo(x)))
         card = dict(members[0])
         card.pop("details", None)
         if len(members) > 1:
