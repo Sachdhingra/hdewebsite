@@ -1015,10 +1015,9 @@
       el.innerHTML = C.stores.map(function (s) {
         if (s.openingSoon) {
           return '<article class="store store--soon"><span class="tag">Opening soon</span><h3>' + esc(s.name) + "</h3>" +
-            "<p>We are opening soon at our favourite location. Until then, visit us in Patel Nagar or call us for a free consultation over the phone.</p>" +
-            "<dl><div><dt>Address</dt><dd>" + esc(s.address) + "</dd></div><div><dt>Phone</dt><dd>" + esc(s.phone) + "</dd></div></dl>" +
-            '<div class="btns"><a class="btn btn--ghost" href="' + esc(s.mapLink) + '" target="_blank" rel="noopener">' + icon("pin") + "See location</a>" +
-            '<a class="btn btn--ghost" href="tel:' + esc(s.phoneHref) + '">' + icon("phone") + "Call</a></div></article>";
+            "<p>We are opening soon at our favourite location, " + esc(s.address.split(",")[0]) + ", " + esc(s.landmark.replace(/^Near/, "near")) + ". " +
+            "It is not open for visits yet. Until then, visit us in Patel Nagar or call us for a free consultation over the phone.</p>" +
+            '<div class="btns"><a class="btn btn--ghost" href="tel:' + esc(B.phoneHref) + '">' + icon("phone") + "Call for a free consultation</a></div></article>";
         }
         return '<article class="store"><span class="tag">' + esc(s.landmark) + "</span><h3>" + esc(s.name) + "</h3>" +
           (s.rating ? '<p class="store-rating"><span class="stars" aria-hidden="true">\u2605</span> ' + esc(s.rating) + " on Google</p>" : "") +
