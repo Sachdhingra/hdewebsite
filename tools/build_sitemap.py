@@ -40,8 +40,9 @@ def main():
             urls.append((BASE + "product/" + pid + ".html", "0.6", ""))
     rows = []
     for loc, prio, mod in urls:
-        rows.append("  <url><loc>%s</loc>%s<priority>%s</priority></url>" % (
-            escape(loc), "<lastmod>%s</lastmod>" % mod if mod else "", prio))
+        # <priority> is ignored by Google and Bing, so it is not written.
+        rows.append("  <url><loc>%s</loc>%s</url>" % (
+            escape(loc), "<lastmod>%s</lastmod>" % mod if mod else ""))
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n"
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
     print("sitemap.xml: %d pages (%d products)" % (len(urls), len(seen)))
