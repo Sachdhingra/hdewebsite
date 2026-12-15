@@ -29,11 +29,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Single deploy job since we're just deploying
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # Build and deploy run as separate jobs, as in GitHub's own Pages starters.
+  # In one job, deploy-pages often looked for the artifact before it was
+  # registered and failed with "No artifacts named github-pages were found".
+  build:
     runs-on: ubuntu-latest
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     steps:
@@ -46,6 +45,14 @@ jobs:
         with:
           # Upload only the public site (site/), not the whole repo
           path: 'site'
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
