@@ -22044,20 +22044,6 @@ window.HDE_CATALOG = { updated: "2026-12-15", rooms: {"bedroom": {"image": "asse
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/f/l/flow12_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
-  "id": "56111500sd00554",
-  "sku": "56111500SD00554",
-  "name": "Hush 1100 X 450 Felt Screen",
-  "room": "office",
-  "type": "Tables",
-  "family": "Hush Edge Mounted Privacy Screen - 1100 X 450 (Bright Yellow)",
-  "from": 3540,
-  "mrp": true,
-  "note": "1-Year Warranty, Yellow, Plastic",
-  "image": "assets/img/products/56111500sd00554.jpg",
-  "source": "https://interio.com/product/hush-1100-x-450-felt-screen-56111500SD00554",
-  "remoteImage": "https://interio.static.n7.io/media/catalog/product/h/u/hush6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
- },
- {
   "id": "56111500sd00553",
   "sku": "56111500SD00553",
   "name": "Hush 1100 X 450 Felt Screen",
@@ -22070,6 +22056,20 @@ window.HDE_CATALOG = { updated: "2026-12-15", rooms: {"bedroom": {"image": "asse
   "image": "assets/img/products/56111500sd00553.jpg",
   "source": "https://interio.com/product/hush-1100-x-450-felt-screen-56111500SD00553",
   "remoteImage": "https://interio.static.n7.io/media/catalog/product/h/u/hush5_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
+ },
+ {
+  "id": "56111500sd00554",
+  "sku": "56111500SD00554",
+  "name": "Hush 1100 X 450 Felt Screen",
+  "room": "office",
+  "type": "Tables",
+  "family": "Hush Edge Mounted Privacy Screen - 1100 X 450 (Bright Yellow)",
+  "from": 3540,
+  "mrp": true,
+  "note": "1-Year Warranty, Yellow, Plastic",
+  "image": "assets/img/products/56111500sd00554.jpg",
+  "source": "https://interio.com/product/hush-1100-x-450-felt-screen-56111500SD00554",
+  "remoteImage": "https://interio.static.n7.io/media/catalog/product/h/u/hush6_01_1920x1080.jpg?optimize=high&bg-color=255,255,255&fit=bounds&width=640"
  },
  {
   "id": "56111500sd00551",
@@ -27062,7 +27062,7 @@ window.HDE_CATALOG = { updated: "2026-12-15", rooms: {"bedroom": {"image": "asse
    {
     "id": "slim2drldrrus184",
     "name": "Russet",
-    "price": 95438
+    "price": 47719
    }
   ],
   "variants": 4,
