@@ -209,6 +209,25 @@ PAGES = [
         "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY],
     },
     {
+        "slug": "study-table-in-dehradun", "room": "office", "interest": "Home Office",
+        "types": ["Work desks & Study Tables", "Study Table"],
+        "title": "Study Table in Dehradun | Godrej Interio Study Tables",
+        "desc": "Godrej Interio study tables, computer tables and work-from-home desks in Dehradun. See them at our Patel Nagar showroom. Ask for today's best price.",
+        "h1": "Study tables in Dehradun",
+        "sub": "Godrej Interio study tables, computer tables and work-from-home desks for students and home offices.",
+        "intro": [
+            "Dehradun is a city of schools, colleges and coaching centres, and many families now work from home too. A good study table gives a steady surface at the right height, with room for books, a laptop and a lamp. At our Patel Nagar showroom you can sit at Godrej Interio study tables and check the size and finish in person.",
+            "Here are the study tables, computer tables and work desks in the current range, with MRP. Ask us for today's best price, finishes and stock.",
+        ],
+        "tips": [
+            ("Measure the space", "Note the wall length, and leave about 75 cm behind the table so the chair can move freely."),
+            ("Height for the user", "Adults are comfortable at a 75 cm desk. Younger children need a lower table or a chair that adjusts. A height adjustable desk suits everyone in the family."),
+            ("Storage keeps it tidy", "Drawers, shelves or a keyboard tray keep books and cables off the desk, which helps with long hours of study."),
+        ],
+        "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY,
+                ("Do you have a chair to go with it?", "Yes. Godrej Interio ergonomic chairs suit students and home offices. Try them with the table at our Patel Nagar showroom.")],
+    },
+    {
         "slug": "modular-kitchen-in-dehradun", "room": "kitchen", "interest": "Modular Kitchen",
         "types": ["Modular Kitchen Sets"], "kitchen": True,
         "title": "Modular Kitchen in Dehradun | Godrej Interio Kitchens",

@@ -43,6 +43,7 @@ FOOTER = (
     '<li><a href="home-lockers-in-dehradun.html">Home lockers</a></li>\n'
     '<li><a href="dining-tables-in-dehradun.html">Dining tables</a></li>\n'
     '<li><a href="office-chairs-in-dehradun.html">Office chairs</a></li>\n'
+    '<li><a href="study-table-in-dehradun.html">Study tables</a></li>\n'
     '<li><a href="modular-kitchen-in-dehradun.html">Modular kitchens</a></li>\n'
     '<li><a href="wedding-furniture-dehradun.html">Wedding furniture</a></li>\n'
     '</ul>\n'
