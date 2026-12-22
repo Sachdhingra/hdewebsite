@@ -137,6 +137,24 @@ PAGES = [
         "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY, FAQ_EMI],
     },
     {
+        "slug": "dressing-table-in-dehradun", "room": "bedroom", "interest": "Bedroom",
+        "types": ["Dressers", "Dressing Table"],
+        "title": "Dressing Table in Dehradun | Godrej Interio Dressers",
+        "desc": "Godrej Interio dressing tables and dressers in Dehradun, in wood and steel. See them at our Patel Nagar showroom. Ask for today's best price.",
+        "h1": "Dressing tables in Dehradun",
+        "sub": "Godrej Interio dressing tables and dressers, with mirrors, drawers and matching stools.",
+        "intro": [
+            "A dressing table is one of the first things families buy when setting up a bedroom for a wedding or a new home. At our Patel Nagar showroom you can see Godrej Interio dressing tables beside the beds and wardrobes they match, and check the mirror, drawers and finish in person.",
+            "Here are the dressing tables and dressers in the current range, with MRP. Ask us for today's best price, finishes and stock.",
+        ],
+        "tips": [
+            ("Light and mirror", "Place it near a window or a good light, and check the mirror height suits the people who will use it most."),
+            ("Storage you need", "Count the drawers. Jewellery, cosmetics and hair tools fit best in shallow drawers, and lockable ones keep valuables safe."),
+            ("Match the bedroom", "Pick a finish that goes with your bed and wardrobe. A dresser with a stool saves buying one separately."),
+        ],
+        "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY, FAQ_EMI],
+    },
+    {
         "slug": "godrej-almirah-in-dehradun", "room": "storage", "interest": "Storage",
         "types": ["Steel Almirahs", "Wooden Wardrobes"],
         "title": "Godrej Almirah in Dehradun | Steel Almirahs and Wardrobes",
