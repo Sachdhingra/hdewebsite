@@ -101,6 +101,24 @@ PAGES = [
         "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY, FAQ_EMI],
     },
     {
+        "slug": "tv-unit-in-dehradun", "room": "living", "interest": "Living Room",
+        "types": ["TV Units"],
+        "title": "TV Unit in Dehradun | Godrej Interio TV Units",
+        "desc": "Godrej Interio TV units and media units in Dehradun, in solid and engineered wood. See them at our Patel Nagar showroom. Ask for today's best price.",
+        "h1": "TV units in Dehradun",
+        "sub": "Godrej Interio TV units and media units with shelves, drawers and space for your set-top box.",
+        "intro": [
+            "The TV unit anchors the living room: it holds the television, the set-top box and the speakers, and keeps the wires out of sight. At our Patel Nagar showroom you can see Godrej Interio TV units next to the sofas and centre tables they suit, and check the size, storage and finish in person.",
+            "Here are the TV units and media units in the current range, with MRP. Ask us for today's best price, finishes and stock.",
+        ],
+        "tips": [
+            ("Size to the screen", "Pick a unit at least as wide as your TV, and a little wider if you have speakers or a soundbar beside it."),
+            ("Eye level", "The middle of the screen should sit near eye level when you are seated, so check the unit's height with your sofa."),
+            ("Plan the wires", "Look for cable holes and open shelves for the set-top box and router, so the wiring stays neat."),
+        ],
+        "faq": [FAQ_WHERE, FAQ_PRICE, FAQ_DELIVERY, FAQ_EMI],
+    },
+    {
         "slug": "beds-in-dehradun", "room": "bedroom", "interest": "Bedroom",
         "types": ["Wooden Beds", "Metal Beds", "Beds"],
         "title": "Beds in Dehradun | Godrej Interio Storage, King, Queen Beds",
